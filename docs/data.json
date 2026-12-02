@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-01 19:30:00",
- "limit_captured_at": "2026-12-01 19:30:00",
- "updated_at_beijing": "2026-12-02 11:30:00",
- "limit_captured_at_beijing": "2026-12-02 11:30:00",
+ "updated_at": "2026-12-01 22:30:01",
+ "limit_captured_at": "2026-12-01 22:30:01",
+ "updated_at_beijing": "2026-12-02 14:30:01",
+ "limit_captured_at_beijing": "2026-12-02 14:30:01",
  "local_tz_matches_beijing": false,
  "weights": {
   "fee": 0.25,
@@ -589,10 +589,6 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.54,
    "company": "易方达基金",
-   "lof_name": "纳斯达克100LOF",
-   "lof_price": 4.521,
-   "lof_chg": 0.58,
-   "lof_premium": 11.12,
    "scores": {
     "fee": 77.8,
     "tracking_error": 63.2,
@@ -1186,12 +1182,7 @@
    "score_estimated": [
     "scale"
    ],
-   "score": 36.9,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 36.9
   },
   {
    "code": "024237",
@@ -1458,9 +1449,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.0,
    "company": "嘉实基金",
-   "price": 2.045,
-   "price_chg": 0.79,
-   "premium": 20.41,
+   "price": 2.039,
+   "price_chg": 0.49,
+   "premium": 20.05,
    "scores": {
     "fee": 100.0,
     "tracking_error": 98.3,
@@ -1488,9 +1479,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.06,
    "company": "招商基金",
-   "price": 2.321,
-   "price_chg": 0.83,
-   "premium": 18.72,
+   "price": 2.314,
+   "price_chg": 0.52,
+   "premium": 18.36,
    "scores": {
     "fee": 87.5,
     "tracking_error": 93.3,
@@ -1518,9 +1509,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 0.99,
    "company": "易方达基金",
-   "price": 2.022,
-   "price_chg": 0.9,
-   "premium": 20.07,
+   "price": 2.019,
+   "price_chg": 0.75,
+   "premium": 19.89,
    "scores": {
     "fee": 100.0,
     "tracking_error": 99.2,
@@ -1548,9 +1539,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 0.99,
    "company": "国泰基金",
-   "price": 2.169,
-   "price_chg": -0.32,
-   "premium": 19.98,
+   "price": 2.164,
+   "price_chg": -0.55,
+   "premium": 19.7,
    "scores": {
     "fee": 50.0,
     "tracking_error": 99.2,
@@ -1578,9 +1569,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.02,
    "company": "汇添富基金",
-   "price": 2.325,
-   "price_chg": 0.74,
-   "premium": 17.69,
+   "price": 2.315,
+   "price_chg": 0.3,
+   "premium": 17.19,
    "scores": {
     "fee": 87.5,
     "tracking_error": 96.6,
@@ -1608,9 +1599,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.05,
    "company": "博时基金",
-   "price": 2.384,
-   "price_chg": 0.76,
-   "premium": 17.48,
+   "price": 2.375,
+   "price_chg": 0.38,
+   "premium": 17.04,
    "scores": {
     "fee": 87.5,
     "tracking_error": 94.1,
@@ -1638,9 +1629,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.03,
    "company": "华安基金",
-   "price": 2.403,
-   "price_chg": 0.59,
-   "premium": 17.01,
+   "price": 2.396,
+   "price_chg": 0.29,
+   "premium": 16.67,
    "scores": {
     "fee": 50.0,
     "tracking_error": 95.8,
@@ -1668,9 +1659,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 0.98,
    "company": "富国基金",
-   "price": 2.031,
-   "price_chg": 0.89,
-   "premium": 17.94,
+   "price": 2.024,
+   "price_chg": 0.55,
+   "premium": 17.54,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
@@ -1698,9 +1689,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.01,
    "company": "广发基金",
-   "price": 1.599,
-   "price_chg": 0.76,
-   "premium": 18.38,
+   "price": 1.591,
+   "price_chg": 0.25,
+   "premium": 17.79,
    "scores": {
     "fee": 0.0,
     "tracking_error": 97.5,
@@ -1728,9 +1719,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.02,
    "company": "大成基金",
-   "price": 1.742,
-   "price_chg": 0.75,
-   "premium": 15.82,
+   "price": 1.736,
+   "price_chg": 0.4,
+   "premium": 15.42,
    "scores": {
     "fee": 0.0,
     "tracking_error": 96.6,
@@ -1758,9 +1749,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.02,
    "company": "华泰柏瑞基金",
-   "price": 2.406,
-   "price_chg": 0.8,
-   "premium": 15.88,
+   "price": 2.395,
+   "price_chg": 0.34,
+   "premium": 15.35,
    "scores": {
     "fee": 0.0,
     "tracking_error": 96.6,
@@ -1788,9 +1779,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 2.17,
    "company": "华夏基金",
-   "price": 2.642,
-   "price_chg": 0.72,
-   "premium": 17.97,
+   "price": 2.63,
+   "price_chg": 0.27,
+   "premium": 17.43,
    "scores": {
     "fee": 50.0,
     "tracking_error": 0.0,
@@ -1958,9 +1949,9 @@
    "tracking_error": 1.22,
    "company": "易方达基金",
    "lof_name": "标普500LOF",
-   "lof_price": 3.144,
-   "lof_chg": 0.35,
-   "lof_premium": 5.06,
+   "lof_price": 3.132,
+   "lof_chg": -0.03,
+   "lof_premium": 4.66,
    "scores": {
     "fee": 44.3,
     "tracking_error": 100.0,
@@ -2180,9 +2171,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.01,
    "company": "国泰基金",
-   "price": 1.992,
-   "price_chg": 0.5,
-   "premium": 9.02,
+   "price": 1.99,
+   "price_chg": 0.4,
+   "premium": 8.91,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
@@ -2210,9 +2201,9 @@
    "nav_date": "2026-11-30",
    "tracking_error": 1.08,
    "company": "博时基金",
-   "price": 2.565,
-   "price_chg": 0.83,
-   "premium": 10.11,
+   "price": 2.567,
+   "price_chg": 0.9,
+   "premium": 10.2,
    "scores": {
     "fee": 0.0,
     "tracking_error": 93.9,
@@ -2253,16 +2244,7 @@
    "score": 48.2
   }
  ],
- "changes": [
-  {
-   "code": "031611",
-   "name": "招商纳斯达克100ETF发起式联接(QDII)T",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  }
- ],
+ "changes": [],
  "history": [
   {
    "code": "031611",
@@ -2629,10 +2611,10 @@
   "fund_count": 79,
   "build_failed": [],
   "tracking_error_failed": [
-   "030178",
    "030171",
-   "030959",
+   "030178",
    "031065",
+   "030959",
    "031837"
   ],
   "etf_quote_missing": [],
@@ -2653,6 +2635,6 @@
   "limit_crosscheck_confirmed": 46,
   "limit_crosscheck_conflicts": [],
   "score_estimated_count": 13,
-  "lof_count": 2
+  "lof_count": 1
  }
 }
