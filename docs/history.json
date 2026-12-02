@@ -1,6 +1,15 @@
 {
  "records": [
   {
+   "code": "031611",
+   "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+   "index": "NDX100",
+   "direction": "suspended",
+   "from": "额度未公布",
+   "to": "暂停申购",
+   "at": "2026-12-02 11:30:00"
+  },
+  {
    "code": "008971",
    "name": "大成纳斯达克100ETF联接(QDII)C",
    "index": "NDX100",
