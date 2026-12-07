@@ -1,6 +1,42 @@
 {
  "records": [
   {
+   "code": "030959",
+   "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+   "index": "NDX100",
+   "direction": "suspended",
+   "from": "额度未公布",
+   "to": "暂停申购",
+   "at": "2026-12-07 11:30:02"
+  },
+  {
+   "code": "030178",
+   "name": "天弘纳斯达克100指数发起(QDII)T",
+   "index": "NDX100",
+   "direction": "loosened",
+   "from": "额度未公布",
+   "to": "不限额",
+   "at": "2026-12-07 11:30:02"
+  },
+  {
+   "code": "030574",
+   "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+   "index": "NDX100",
+   "direction": "suspended",
+   "from": "额度未公布",
+   "to": "暂停申购",
+   "at": "2026-12-07 11:30:02"
+  },
+  {
+   "code": "021778",
+   "name": "广发纳指100ETF联接(QDII)人民币F",
+   "index": "NDX100",
+   "direction": "reopened",
+   "from": "暂停申购",
+   "to": "额度未公布",
+   "at": "2026-12-07 11:30:02"
+  },
+  {
    "code": "270042",
    "name": "广发纳斯达克100ETF联接人民币(QDII)A",
    "index": "NDX100",
