@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-06 19:30:02",
- "limit_captured_at": "2026-12-06 19:30:02",
- "updated_at_beijing": "2026-12-07 11:30:02",
- "limit_captured_at_beijing": "2026-12-07 11:30:02",
+ "updated_at": "2026-12-06 22:30:01",
+ "limit_captured_at": "2026-12-06 22:30:01",
+ "updated_at_beijing": "2026-12-07 14:30:01",
+ "limit_captured_at_beijing": "2026-12-07 14:30:01",
  "local_tz_matches_beijing": false,
  "weights": {
   "fee": 0.25,
@@ -43,12 +43,7 @@
     "tracking_error",
     "scale"
    ],
-   "score": 76.0,
-   "limit_change": {
-    "direction": "loosened",
-    "prev_label": "额度未公布",
-    "curr_label": "不限额"
-   }
+   "score": 76.0
   },
   {
    "code": "016452",
@@ -329,12 +324,7 @@
    "score_estimated": [
     "scale"
    ],
-   "score": 54.0,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 54.0
   },
   {
    "code": "161130",
@@ -355,9 +345,9 @@
    "tracking_error": 1.54,
    "company": "易方达基金",
    "lof_name": "纳斯达克100LOF",
-   "lof_price": 4.444,
-   "lof_chg": -0.09,
-   "lof_premium": 7.15,
+   "lof_price": 4.419,
+   "lof_chg": -0.65,
+   "lof_premium": 6.54,
    "scores": {
     "fee": 82.4,
     "tracking_error": 63.2,
@@ -694,12 +684,7 @@
    "score_estimated": [
     "limit"
    ],
-   "score": 46.6,
-   "limit_change": {
-    "direction": "reopened",
-    "prev_label": "暂停申购",
-    "curr_label": "额度未公布"
-   }
+   "score": 46.6
   },
   {
    "code": "019547",
@@ -842,12 +827,7 @@
     "tracking_error",
     "scale"
    ],
-   "score": 43.3,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 43.3
   },
   {
    "code": "019441",
@@ -1958,9 +1938,9 @@
    "tracking_error": 1.22,
    "company": "易方达基金",
    "lof_name": "标普500LOF",
-   "lof_price": 3.124,
-   "lof_chg": -0.16,
-   "lof_premium": 3.59,
+   "lof_price": 3.111,
+   "lof_chg": -0.58,
+   "lof_premium": 3.16,
    "scores": {
     "fee": 44.3,
     "tracking_error": 100.0,
@@ -2249,40 +2229,7 @@
    "score": 48.2
   }
  ],
- "changes": [
-  {
-   "code": "021778",
-   "name": "广发纳指100ETF联接(QDII)人民币F",
-   "index": "NDX100",
-   "direction": "reopened",
-   "from": "暂停申购",
-   "to": "额度未公布"
-  },
-  {
-   "code": "030574",
-   "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  },
-  {
-   "code": "030178",
-   "name": "天弘纳斯达克100指数发起(QDII)T",
-   "index": "NDX100",
-   "direction": "loosened",
-   "from": "额度未公布",
-   "to": "不限额"
-  },
-  {
-   "code": "030959",
-   "name": "广发纳斯达克100ETF联接人民币(QDII)T",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  }
- ],
+ "changes": [],
  "history": [
   {
    "code": "030959",
@@ -2649,27 +2596,27 @@
   "fund_count": 79,
   "build_failed": [],
   "tracking_error_failed": [
-   "030178",
    "030171",
+   "030178",
    "031065",
    "030959",
    "031837"
   ],
   "etf_quote_missing": [
    "159501",
-   "159612",
    "159513",
+   "159612",
    "159632",
    "159655",
    "159659",
+   "159696",
    "159660",
    "159941",
-   "159696",
    "513100",
-   "513110",
-   "513500",
    "513300",
+   "513110",
    "513390",
+   "513500",
    "513650",
    "513870"
   ],
