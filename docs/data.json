@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-07 22:30:01",
- "limit_captured_at": "2026-12-07 22:30:01",
- "updated_at_beijing": "2026-12-08 14:30:01",
- "limit_captured_at_beijing": "2026-12-08 14:30:01",
+ "updated_at": "2026-12-08 19:30:02",
+ "limit_captured_at": "2026-12-08 19:30:02",
+ "updated_at_beijing": "2026-12-09 11:30:02",
+ "limit_captured_at_beijing": "2026-12-09 11:30:02",
  "local_tz_matches_beijing": false,
  "weights": {
   "fee": 0.25,
@@ -29,8 +29,8 @@
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
-   "nav": 1.8448,
-   "nav_date": "2026-12-04",
+   "nav": 1.8168,
+   "nav_date": "2026-12-07",
    "tracking_error": null,
    "company": "天弘基金",
    "scores": {
@@ -43,7 +43,7 @@
     "tracking_error",
     "scale"
    ],
-   "score": 76.9
+   "score": 76.8
   },
   {
    "code": "016452",
@@ -59,18 +59,18 @@
    "buy_fee": 0.12,
    "scale": 6732310587.87,
    "scale_date": "2026-09-30",
-   "nav": 2.0748,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.49,
+   "nav": 2.0433,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.5,
    "company": "南方基金",
    "scores": {
     "fee": 76.5,
-    "tracking_error": 66.9,
+    "tracking_error": 66.2,
     "scale": 90.4,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 62.8
+   "score": 62.6
   },
   {
    "code": "040046",
@@ -86,8 +86,8 @@
    "buy_fee": 0.12,
    "scale": 6339118080.3,
    "scale_date": "2026-09-30",
-   "nav": 7.3769,
-   "nav_date": "2026-12-04",
+   "nav": 7.2579,
+   "nav_date": "2026-12-07",
    "tracking_error": 0.98,
    "company": "华安基金",
    "scores": {
@@ -113,8 +113,8 @@
    "buy_fee": 0.13,
    "scale": 12281448598.37,
    "scale_date": "2026-09-30",
-   "nav": 7.3379,
-   "nav_date": "2026-12-04",
+   "nav": 7.2203,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.01,
    "company": "广发基金",
    "scores": {
@@ -140,18 +140,18 @@
    "buy_fee": 0.0,
    "scale": 4648602702.48,
    "scale_date": "2026-09-30",
-   "nav": 2.065,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.49,
+   "nav": 2.0337,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.5,
    "company": "南方基金",
    "scores": {
     "fee": 64.7,
-    "tracking_error": 66.9,
+    "tracking_error": 66.2,
     "scale": 84.4,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 58.4
+   "score": 58.2
   },
   {
    "code": "032025",
@@ -169,11 +169,11 @@
    "scale_date": "--",
    "nav": null,
    "nav_date": "--",
-   "tracking_error": 1.49,
+   "tracking_error": 1.5,
    "company": "南方基金",
    "scores": {
     "fee": 100.0,
-    "tracking_error": 66.9,
+    "tracking_error": 66.2,
     "scale": null,
     "limit": null
    },
@@ -181,7 +181,7 @@
     "scale",
     "limit"
    ],
-   "score": 58.3
+   "score": 58.1
   },
   {
    "code": "000834",
@@ -197,8 +197,8 @@
    "buy_fee": 0.12,
    "scale": 4958120057.2,
    "scale_date": "2026-09-30",
-   "nav": 5.62,
-   "nav_date": "2026-12-04",
+   "nav": 5.5273,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.03,
    "company": "大成基金",
    "scores": {
@@ -269,7 +269,7 @@
     "scale",
     "limit"
    ],
-   "score": 56.3
+   "score": 56.2
   },
   {
    "code": "021000",
@@ -285,20 +285,20 @@
    "buy_fee": null,
    "scale": 4079372962.14,
    "scale_date": "2026-09-30",
-   "nav": 2.0747,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.49,
+   "nav": 2.0433,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.5,
    "company": "南方基金",
    "scores": {
     "fee": 75.3,
-    "tracking_error": 66.9,
+    "tracking_error": 66.2,
     "scale": 82.4,
     "limit": null
    },
    "score_estimated": [
     "limit"
    ],
-   "score": 56.1
+   "score": 56.0
   },
   {
    "code": "018043",
@@ -314,18 +314,18 @@
    "buy_fee": 0.1,
    "scale": 3243965528.48,
    "scale_date": "2026-09-30",
-   "nav": 1.8449,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.58,
+   "nav": 1.8169,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.59,
    "company": "天弘基金",
    "scores": {
     "fee": 82.4,
-    "tracking_error": 61.0,
+    "tracking_error": 60.4,
     "scale": 78.7,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 55.5
+   "score": 55.4
   },
   {
    "code": "030574",
@@ -341,20 +341,20 @@
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
-   "nav": 1.4737,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.75,
+   "nav": 1.4513,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.76,
    "company": "汇添富基金",
    "scores": {
     "fee": 100.0,
-    "tracking_error": 50.0,
+    "tracking_error": 49.4,
     "scale": null,
     "limit": 0.0
    },
    "score_estimated": [
     "scale"
    ],
-   "score": 54.0
+   "score": 53.9
   },
   {
    "code": "161130",
@@ -370,22 +370,22 @@
    "buy_fee": 0.12,
    "scale": 1741351164.38,
    "scale_date": "2026-09-30",
-   "nav": 4.0456,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.55,
+   "nav": 3.984,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.56,
    "company": "易方达基金",
    "lof_name": "纳斯达克100LOF",
-   "lof_price": 4.444,
-   "lof_chg": 0.54,
-   "lof_premium": 9.85,
+   "lof_price": 4.402,
+   "lof_chg": -0.88,
+   "lof_premium": 10.49,
    "scores": {
     "fee": 82.4,
-    "tracking_error": 63.0,
+    "tracking_error": 62.3,
     "scale": 68.7,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 53.5
+   "score": 53.3
   },
   {
    "code": "006479",
@@ -401,8 +401,8 @@
    "buy_fee": 0.0,
    "scale": 6463001687.92,
    "scale_date": "2026-09-30",
-   "nav": 7.206,
-   "nav_date": "2026-12-04",
+   "nav": 7.0905,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.01,
    "company": "广发基金",
    "scores": {
@@ -428,8 +428,8 @@
    "buy_fee": 0.1,
    "scale": 1989483877.97,
    "scale_date": "2026-09-30",
-   "nav": 1.9786,
-   "nav_date": "2026-12-04",
+   "nav": 1.9484,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.61,
    "company": "嘉实基金",
    "scores": {
@@ -455,18 +455,18 @@
    "buy_fee": 0.15,
    "scale": 2881525882.73,
    "scale_date": "2026-09-30",
-   "nav": 4.022,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.1,
+   "nav": 3.957,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.11,
    "company": "国泰基金",
    "scores": {
     "fee": 35.3,
-    "tracking_error": 92.2,
+    "tracking_error": 91.6,
     "scale": 76.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 51.1
+   "score": 50.9
   },
   {
    "code": "019736",
@@ -482,45 +482,18 @@
    "buy_fee": 0.12,
    "scale": 1445668949.71,
    "scale_date": "2026-09-30",
-   "nav": 1.3523,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.84,
+   "nav": 1.332,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.85,
    "company": "宝盈基金",
    "scores": {
     "fee": 76.5,
-    "tracking_error": 44.2,
+    "tracking_error": 43.5,
     "scale": 65.8,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 51.0
-  },
-  {
-   "code": "016055",
-   "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.65,
-   "buy_fee": 0.1,
-   "scale": 1456683608.04,
-   "scale_date": "2026-09-30",
-   "nav": 1.9264,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.59,
-   "company": "博时基金",
-   "scores": {
-    "fee": 76.5,
-    "tracking_error": 60.4,
-    "scale": 65.9,
-    "limit": 0.0
-   },
-   "score_estimated": [],
-   "score": 50.7
+   "score": 50.8
   },
   {
    "code": "014978",
@@ -536,14 +509,41 @@
    "buy_fee": 0.0,
    "scale": 1513579921.83,
    "scale_date": "2026-09-30",
-   "nav": 7.2212,
-   "nav_date": "2026-12-04",
+   "nav": 7.1046,
+   "nav_date": "2026-12-07",
    "tracking_error": 0.98,
    "company": "华安基金",
    "scores": {
     "fee": 35.3,
     "tracking_error": 100.0,
     "scale": 66.5,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 50.5
+  },
+  {
+   "code": "016055",
+   "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.65,
+   "buy_fee": 0.1,
+   "scale": 1456683608.04,
+   "scale_date": "2026-09-30",
+   "nav": 1.8976,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.6,
+   "company": "博时基金",
+   "scores": {
+    "fee": 76.5,
+    "tracking_error": 59.7,
+    "scale": 65.9,
     "limit": 0.0
    },
    "score_estimated": [],
@@ -563,18 +563,18 @@
    "buy_fee": 0.12,
    "scale": 812217453.13,
    "scale_date": "2026-09-30",
-   "nav": 1.4985,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.68,
+   "nav": 1.4756,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.69,
    "company": "华泰柏瑞基金",
    "scores": {
     "fee": 76.5,
-    "tracking_error": 54.5,
+    "tracking_error": 53.9,
     "scale": 56.5,
     "limit": 13.0
    },
    "score_estimated": [],
-   "score": 50.1
+   "score": 50.0
   },
   {
    "code": "018044",
@@ -590,18 +590,18 @@
    "buy_fee": 0.0,
    "scale": 3169616297.11,
    "scale_date": "2026-09-30",
-   "nav": 1.8284,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.58,
+   "nav": 1.8006,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.59,
    "company": "天弘基金",
    "scores": {
     "fee": 58.8,
-    "tracking_error": 61.0,
+    "tracking_error": 60.4,
     "scale": 78.3,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 49.5
+   "score": 49.4
   },
   {
    "code": "018966",
@@ -617,18 +617,18 @@
    "buy_fee": 0.12,
    "scale": 2035212744.76,
    "scale_date": "2026-09-30",
-   "nav": 1.4737,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.75,
+   "nav": 1.4513,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.76,
    "company": "汇添富基金",
    "scores": {
     "fee": 76.5,
-    "tracking_error": 50.0,
+    "tracking_error": 49.4,
     "scale": 71.2,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 49.4
+   "score": 49.3
   },
   {
    "code": "019172",
@@ -644,18 +644,18 @@
    "buy_fee": 0.12,
    "scale": 3202583178.65,
    "scale_date": "2026-09-30",
-   "nav": 1.5917,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.35,
+   "nav": 1.5684,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.36,
    "company": "摩根基金(中国)",
    "scores": {
     "fee": 82.4,
-    "tracking_error": 11.0,
+    "tracking_error": 10.4,
     "scale": 78.5,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 47.3
+   "score": 47.2
   },
   {
    "code": "021778",
@@ -671,8 +671,8 @@
    "buy_fee": null,
    "scale": 2459543140.61,
    "scale_date": "2026-09-30",
-   "nav": 7.3083,
-   "nav_date": "2026-12-04",
+   "nav": 7.1911,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.01,
    "company": "广发基金",
    "scores": {
@@ -700,18 +700,18 @@
    "buy_fee": 0.12,
    "scale": 2323002912.2,
    "scale_date": "2026-09-30",
-   "nav": 1.4344,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.99,
+   "nav": 1.4128,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.0,
    "company": "招商基金",
    "scores": {
     "fee": 76.5,
-    "tracking_error": 34.4,
+    "tracking_error": 33.8,
     "scale": 73.3,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 46.0
+   "score": 45.9
   },
   {
    "code": "016533",
@@ -727,18 +727,18 @@
    "buy_fee": 0.0,
    "scale": 1538658743.47,
    "scale_date": "2026-09-30",
-   "nav": 1.9549,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.6,
+   "nav": 1.925,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.61,
    "company": "嘉实基金",
    "scores": {
     "fee": 52.9,
-    "tracking_error": 59.7,
+    "tracking_error": 59.1,
     "scale": 66.7,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 44.8
+   "score": 44.7
   },
   {
    "code": "030959",
@@ -754,8 +754,8 @@
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
-   "nav": 7.3378,
-   "nav_date": "2026-12-04",
+   "nav": 7.2202,
+   "nav_date": "2026-12-07",
    "tracking_error": null,
    "company": "广发基金",
    "scores": {
@@ -768,7 +768,7 @@
     "tracking_error",
     "scale"
    ],
-   "score": 44.3
+   "score": 44.1
   },
   {
    "code": "031611",
@@ -786,18 +786,18 @@
    "scale_date": "--",
    "nav": null,
    "nav_date": "--",
-   "tracking_error": 1.99,
+   "tracking_error": 2.0,
    "company": "招商基金",
    "scores": {
     "fee": 76.5,
-    "tracking_error": 34.4,
+    "tracking_error": 33.8,
     "scale": null,
     "limit": 0.0
    },
    "score_estimated": [
     "scale"
    ],
-   "score": 44.3
+   "score": 44.1
   },
   {
    "code": "031065",
@@ -828,7 +828,7 @@
     "scale",
     "limit"
    ],
-   "score": 43.7
+   "score": 43.5
   },
   {
    "code": "019441",
@@ -844,8 +844,8 @@
    "buy_fee": 0.1,
    "scale": 1485853831.06,
    "scale_date": "2026-09-30",
-   "nav": 1.5323,
-   "nav_date": "2026-12-04",
+   "nav": 1.5091,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.27,
    "company": "万家基金",
    "scores": {
@@ -871,8 +871,8 @@
    "buy_fee": 0.0,
    "scale": 1114753479.66,
    "scale_date": "2026-09-30",
-   "nav": 5.5633,
-   "nav_date": "2026-12-04",
+   "nav": 5.4714,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.03,
    "company": "大成基金",
    "scores": {
@@ -898,8 +898,8 @@
    "buy_fee": 0.0,
    "scale": 602606125.03,
    "scale_date": "2026-09-30",
-   "nav": 1.4849,
-   "nav_date": "2026-12-04",
+   "nav": 1.4622,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.68,
    "company": "华泰柏瑞基金",
    "scores": {
@@ -925,8 +925,8 @@
    "buy_fee": 0.0,
    "scale": 465935900.23,
    "scale_date": "2026-09-30",
-   "nav": 1.4703,
-   "nav_date": "2026-12-04",
+   "nav": 1.4479,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.75,
    "company": "汇添富基金",
    "scores": {
@@ -937,33 +937,6 @@
    },
    "score_estimated": [],
    "score": 40.6
-  },
-  {
-   "code": "019737",
-   "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "限大额",
-   "status_mark": "限大额(单日累计购买上限10元。)",
-   "daily_limit": 10.0,
-   "limit_type": "limited",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.9,
-   "buy_fee": 0.0,
-   "scale": 552186847.68,
-   "scale_date": "2026-09-30",
-   "nav": 1.342,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.84,
-   "company": "宝盈基金",
-   "scores": {
-    "fee": 47.1,
-    "tracking_error": 44.2,
-    "scale": 50.3,
-    "limit": 17.4
-   },
-   "score_estimated": [],
-   "score": 39.8
   },
   {
    "code": "031256",
@@ -979,8 +952,8 @@
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
-   "nav": 1.5323,
-   "nav_date": "2026-12-04",
+   "nav": 1.5091,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.27,
    "company": "万家基金",
    "scores": {
@@ -996,6 +969,33 @@
    "score": 39.7
   },
   {
+   "code": "019737",
+   "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "限大额",
+   "status_mark": "限大额(单日累计购买上限10元。)",
+   "daily_limit": 10.0,
+   "limit_type": "limited",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.9,
+   "buy_fee": 0.0,
+   "scale": 552186847.68,
+   "scale_date": "2026-09-30",
+   "nav": 1.3218,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.85,
+   "company": "宝盈基金",
+   "scores": {
+    "fee": 47.1,
+    "tracking_error": 43.5,
+    "scale": 50.3,
+    "limit": 17.4
+   },
+   "score_estimated": [],
+   "score": 39.6
+  },
+  {
    "code": "016057",
    "name": "博时纳斯达克100ETF发起式联接(QDII)C人民币",
    "index": "NDX100",
@@ -1009,45 +1009,18 @@
    "buy_fee": 0.0,
    "scale": 669072350.66,
    "scale_date": "2026-09-30",
-   "nav": 1.8998,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.59,
+   "nav": 1.8714,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.61,
    "company": "博时基金",
    "scores": {
     "fee": 41.2,
-    "tracking_error": 60.4,
+    "tracking_error": 59.1,
     "scale": 53.4,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 38.8
-  },
-  {
-   "code": "539001",
-   "name": "建信纳斯达克100指数(QDII)A人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "限大额",
-   "status_mark": "限大额(单日累计购买上限10元。)",
-   "daily_limit": 10.0,
-   "limit_type": "limited",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 1.0,
-   "buy_fee": 0.12,
-   "scale": 4374353271.19,
-   "scale_date": "2026-09-30",
-   "nav": 3.1411,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.27,
-   "company": "建信基金",
-   "scores": {
-    "fee": 35.3,
-    "tracking_error": 16.2,
-    "scale": 83.5,
-    "limit": 17.4
-   },
-   "score_estimated": [],
-   "score": 38.1
+   "score": 38.4
   },
   {
    "code": "032048",
@@ -1063,8 +1036,8 @@
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
-   "nav": 1.4985,
-   "nav_date": "2026-12-04",
+   "nav": 1.4756,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.38,
    "company": "华泰柏瑞基金",
    "scores": {
@@ -1077,6 +1050,33 @@
     "scale",
     "limit"
    ],
+   "score": 38.0
+  },
+  {
+   "code": "539001",
+   "name": "建信纳斯达克100指数(QDII)A人民币",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "限大额",
+   "status_mark": "限大额(单日累计购买上限10元。)",
+   "daily_limit": 10.0,
+   "limit_type": "limited",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 1.0,
+   "buy_fee": 0.12,
+   "scale": 4374353271.19,
+   "scale_date": "2026-09-30",
+   "nav": 3.0942,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.28,
+   "company": "建信基金",
+   "scores": {
+    "fee": 35.3,
+    "tracking_error": 15.6,
+    "scale": 83.5,
+    "limit": 17.4
+   },
+   "score_estimated": [],
    "score": 38.0
   },
   {
@@ -1093,8 +1093,8 @@
    "buy_fee": null,
    "scale": 162210528.09,
    "scale_date": "2026-09-30",
-   "nav": 1.8245,
-   "nav_date": "2026-12-04",
+   "nav": 1.7967,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.59,
    "company": "天弘基金",
    "scores": {
@@ -1122,18 +1122,18 @@
    "buy_fee": null,
    "scale": 163187871.03,
    "scale_date": "2026-09-30",
-   "nav": 1.9215,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.59,
+   "nav": 1.8928,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.61,
    "company": "博时基金",
    "scores": {
     "fee": 58.8,
-    "tracking_error": 60.4,
+    "tracking_error": 59.1,
     "scale": 30.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 37.5
+   "score": 37.2
   },
   {
    "code": "022664",
@@ -1149,18 +1149,18 @@
    "buy_fee": 0.0,
    "scale": 61819924.91,
    "scale_date": "2026-09-30",
-   "nav": 1.4961,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.67,
+   "nav": 1.4732,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.68,
    "company": "华泰柏瑞基金",
    "scores": {
     "fee": 64.7,
-    "tracking_error": 55.2,
+    "tracking_error": 54.5,
     "scale": 15.3,
     "limit": 13.0
    },
    "score_estimated": [],
-   "score": 37.1
+   "score": 36.9
   },
   {
    "code": "018967",
@@ -1176,18 +1176,18 @@
    "buy_fee": 0.0,
    "scale": 1157706835.17,
    "scale_date": "2026-09-30",
-   "nav": 1.4544,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.75,
+   "nav": 1.4322,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.76,
    "company": "汇添富基金",
    "scores": {
     "fee": 29.4,
-    "tracking_error": 50.0,
+    "tracking_error": 49.4,
     "scale": 62.2,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 35.4
+   "score": 35.2
   },
   {
    "code": "012870",
@@ -1203,18 +1203,18 @@
    "buy_fee": 0.0,
    "scale": 164890622.68,
    "scale_date": "2026-09-30",
-   "nav": 3.9713,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.55,
+   "nav": 3.9108,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.56,
    "company": "易方达基金",
    "scores": {
     "fee": 47.1,
-    "tracking_error": 63.0,
+    "tracking_error": 62.3,
     "scale": 31.0,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 35.3
+   "score": 35.1
   },
   {
    "code": "019173",
@@ -1230,18 +1230,18 @@
    "buy_fee": 0.0,
    "scale": 1108620069.71,
    "scale_date": "2026-09-30",
-   "nav": 1.5758,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.35,
+   "nav": 1.5527,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.36,
    "company": "摩根基金(中国)",
    "scores": {
     "fee": 47.1,
-    "tracking_error": 11.0,
+    "tracking_error": 10.4,
     "scale": 61.5,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 34.2
+   "score": 34.1
   },
   {
    "code": "019442",
@@ -1257,18 +1257,18 @@
    "buy_fee": 0.0,
    "scale": 697236938.38,
    "scale_date": "2026-09-30",
-   "nav": 1.5216,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.26,
+   "nav": 1.4985,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.27,
    "company": "万家基金",
    "scores": {
     "fee": 52.9,
-    "tracking_error": 16.9,
+    "tracking_error": 16.2,
     "scale": 54.1,
     "limit": 13.0
    },
    "score_estimated": [],
-   "score": 34.2
+   "score": 34.0
   },
   {
    "code": "019548",
@@ -1284,18 +1284,18 @@
    "buy_fee": 0.0,
    "scale": 1445611147.16,
    "scale_date": "2026-09-30",
-   "nav": 1.4174,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.99,
+   "nav": 1.396,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.0,
    "company": "招商基金",
    "scores": {
     "fee": 29.4,
-    "tracking_error": 34.4,
+    "tracking_error": 33.8,
     "scale": 65.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 32.4
+   "score": 32.2
   },
   {
    "code": "021838",
@@ -1311,18 +1311,18 @@
    "buy_fee": null,
    "scale": 23779871.33,
    "scale_date": "2026-09-30",
-   "nav": 1.9605,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.61,
+   "nav": 1.9305,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.62,
    "company": "嘉实基金",
    "scores": {
     "fee": 70.6,
-    "tracking_error": 59.1,
+    "tracking_error": 58.4,
     "scale": 0.0,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 32.4
+   "score": 32.2
   },
   {
    "code": "012752",
@@ -1338,18 +1338,18 @@
    "buy_fee": 0.0,
    "scale": 2360824872.38,
    "scale_date": "2026-09-30",
-   "nav": 3.0371,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.27,
+   "nav": 2.9918,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.28,
    "company": "建信基金",
    "scores": {
     "fee": 0.0,
-    "tracking_error": 16.2,
+    "tracking_error": 15.6,
     "scale": 73.6,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 26.8
+   "score": 26.6
   },
   {
    "code": "015299",
@@ -1365,8 +1365,8 @@
    "buy_fee": 0.12,
    "scale": 326139190.09,
    "scale_date": "2026-09-30",
-   "nav": 1.8501,
-   "nav_date": "2026-12-04",
+   "nav": 1.8202,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.52,
    "company": "华夏基金",
    "scores": {
@@ -1392,18 +1392,18 @@
    "buy_fee": 0.0,
    "scale": 115346292.42,
    "scale_date": "2026-09-30",
-   "nav": 3.0515,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.27,
+   "nav": 3.0059,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.28,
    "company": "建信基金",
    "scores": {
     "fee": 0.0,
-    "tracking_error": 16.2,
+    "tracking_error": 15.6,
     "scale": 25.3,
     "limit": 17.4
    },
    "score_estimated": [],
-   "score": 14.7
+   "score": 14.6
   },
   {
    "code": "015300",
@@ -1419,8 +1419,8 @@
    "buy_fee": 0.0,
    "scale": 164032930.92,
    "scale_date": "2026-09-30",
-   "nav": 1.8245,
-   "nav_date": "2026-12-04",
+   "nav": 1.795,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.52,
    "company": "华夏基金",
    "scores": {
@@ -1446,13 +1446,13 @@
    "buy_fee": null,
    "scale": 13367955940.18,
    "scale_date": "2026-09-30",
-   "nav": 1.6874,
-   "nav_date": "2026-12-04",
+   "nav": 1.6602,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.0,
    "company": "嘉实基金",
-   "price": 2.01,
-   "price_chg": 0.7,
-   "premium": 19.12,
+   "price": 1.988,
+   "price_chg": -1.14,
+   "premium": 19.74,
    "scores": {
     "fee": 100.0,
     "tracking_error": 98.3,
@@ -1476,13 +1476,13 @@
    "buy_fee": null,
    "scale": 10273843992.01,
    "scale_date": "2026-09-30",
-   "nav": 1.9424,
-   "nav_date": "2026-12-04",
+   "nav": 1.9114,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.06,
    "company": "招商基金",
-   "price": 2.283,
-   "price_chg": 1.02,
-   "premium": 17.54,
+   "price": 2.257,
+   "price_chg": -1.01,
+   "premium": 18.08,
    "scores": {
     "fee": 87.5,
     "tracking_error": 93.3,
@@ -1506,13 +1506,13 @@
    "buy_fee": null,
    "scale": 5704500383.07,
    "scale_date": "2026-09-30",
-   "nav": 1.6731,
-   "nav_date": "2026-12-04",
+   "nav": 1.6463,
+   "nav_date": "2026-12-07",
    "tracking_error": 0.99,
    "company": "易方达基金",
-   "price": 1.996,
-   "price_chg": 0.3,
-   "premium": 19.3,
+   "price": 1.974,
+   "price_chg": -1.2,
+   "premium": 19.91,
    "scores": {
     "fee": 100.0,
     "tracking_error": 99.2,
@@ -1536,13 +1536,13 @@
    "buy_fee": null,
    "scale": 19765601284.11,
    "scale_date": "2026-09-30",
-   "nav": 1.7961,
-   "nav_date": "2026-12-04",
+   "nav": 1.7673,
+   "nav_date": "2026-12-07",
    "tracking_error": 0.99,
    "company": "国泰基金",
-   "price": 2.131,
-   "price_chg": 0.71,
-   "premium": 18.65,
+   "price": 2.105,
+   "price_chg": -1.13,
+   "premium": 19.11,
    "scores": {
     "fee": 50.0,
     "tracking_error": 99.2,
@@ -1566,16 +1566,16 @@
    "buy_fee": null,
    "scale": 5774231766.58,
    "scale_date": "2026-09-30",
-   "nav": 1.9627,
-   "nav_date": "2026-12-04",
+   "nav": 1.9312,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.02,
    "company": "汇添富基金",
-   "price": 2.277,
-   "price_chg": 1.02,
-   "premium": 16.01,
+   "price": 2.25,
+   "price_chg": -1.27,
+   "premium": 16.51,
    "scores": {
     "fee": 87.5,
-    "tracking_error": 96.6,
+    "tracking_error": 96.7,
     "scale": 27.7,
     "limit": null
    },
@@ -1596,21 +1596,21 @@
    "buy_fee": null,
    "scale": 5048198903.37,
    "scale_date": "2026-09-30",
-   "nav": 2.0161,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.04,
+   "nav": 1.9838,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.05,
    "company": "博时基金",
-   "price": 2.34,
-   "price_chg": 0.95,
-   "premium": 16.07,
+   "price": 2.31,
+   "price_chg": -1.28,
+   "premium": 16.44,
    "scores": {
     "fee": 87.5,
-    "tracking_error": 95.0,
+    "tracking_error": 94.2,
     "scale": 22.3,
     "limit": null
    },
    "score_estimated": [],
-   "score": 68.3
+   "score": 68.0
   },
   {
    "code": "159632",
@@ -1626,13 +1626,13 @@
    "buy_fee": null,
    "scale": 11807689943.57,
    "scale_date": "2026-09-30",
-   "nav": 2.0404,
-   "nav_date": "2026-12-04",
+   "nav": 2.0076,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.03,
    "company": "华安基金",
-   "price": 2.364,
-   "price_chg": 1.07,
-   "premium": 15.86,
+   "price": 2.324,
+   "price_chg": -1.61,
+   "premium": 15.76,
    "scores": {
     "fee": 50.0,
     "tracking_error": 95.8,
@@ -1656,13 +1656,13 @@
    "buy_fee": null,
    "scale": 2890047086.53,
    "scale_date": "2026-09-30",
-   "nav": 1.7109,
-   "nav_date": "2026-12-04",
+   "nav": 1.6834,
+   "nav_date": "2026-12-07",
    "tracking_error": 0.98,
    "company": "富国基金",
-   "price": 1.996,
-   "price_chg": 0.86,
-   "premium": 16.66,
+   "price": 1.974,
+   "price_chg": -1.2,
+   "premium": 17.26,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
@@ -1686,13 +1686,13 @@
    "buy_fee": null,
    "scale": 35053269451.03,
    "scale_date": "2026-09-30",
-   "nav": 1.3419,
-   "nav_date": "2026-12-04",
+   "nav": 1.3204,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.01,
    "company": "广发基金",
-   "price": 1.574,
-   "price_chg": 0.96,
-   "premium": 17.3,
+   "price": 1.551,
+   "price_chg": -1.15,
+   "premium": 17.46,
    "scores": {
     "fee": 0.0,
     "tracking_error": 97.5,
@@ -1716,21 +1716,21 @@
    "buy_fee": null,
    "scale": 8247084312.16,
    "scale_date": "2026-09-30",
-   "nav": 1.4944,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.01,
+   "nav": 1.4702,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.02,
    "company": "大成基金",
-   "price": 1.714,
-   "price_chg": 1.06,
-   "premium": 14.69,
+   "price": 1.688,
+   "price_chg": -1.46,
+   "premium": 14.81,
    "scores": {
     "fee": 0.0,
-    "tracking_error": 97.5,
+    "tracking_error": 96.7,
     "scale": 42.0,
     "limit": null
    },
    "score_estimated": [],
-   "score": 46.5
+   "score": 46.2
   },
   {
    "code": "513110",
@@ -1746,16 +1746,16 @@
    "buy_fee": null,
    "scale": 5206403101.59,
    "scale_date": "2026-09-30",
-   "nav": 2.0627,
-   "nav_date": "2026-12-04",
+   "nav": 2.0298,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.02,
    "company": "华泰柏瑞基金",
-   "price": 2.367,
-   "price_chg": 0.94,
-   "premium": 14.75,
+   "price": 2.331,
+   "price_chg": -1.52,
+   "premium": 14.84,
    "scores": {
     "fee": 0.0,
-    "tracking_error": 96.6,
+    "tracking_error": 96.7,
     "scale": 23.6,
     "limit": null
    },
@@ -1776,13 +1776,13 @@
    "buy_fee": null,
    "scale": 13913693808.13,
    "scale_date": "2026-09-30",
-   "nav": 2.2319,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.17,
+   "nav": 2.1939,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.18,
    "company": "华夏基金",
-   "price": 2.592,
-   "price_chg": 1.09,
-   "premium": 16.13,
+   "price": 2.565,
+   "price_chg": -1.0,
+   "premium": 16.92,
    "scores": {
     "fee": 50.0,
     "tracking_error": 0.0,
@@ -1806,18 +1806,18 @@
    "buy_fee": 0.12,
    "scale": 5931499576.81,
    "scale_date": "2026-09-30",
-   "nav": 1.6119,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.57,
+   "nav": 1.5976,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.58,
    "company": "摩根基金(中国)",
    "scores": {
     "fee": 88.6,
-    "tracking_error": 65.0,
+    "tracking_error": 64.6,
     "scale": 98.6,
     "limit": 100.0
    },
    "score_estimated": [],
-   "score": 88.0
+   "score": 87.9
   },
   {
    "code": "019305",
@@ -1833,18 +1833,18 @@
    "buy_fee": 0.0,
    "scale": 1988132876.0,
    "scale_date": "2026-09-30",
-   "nav": 1.5954,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.58,
+   "nav": 1.5813,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.59,
    "company": "摩根基金(中国)",
    "scores": {
     "fee": 50.6,
-    "tracking_error": 64.0,
+    "tracking_error": 63.6,
     "scale": 75.3,
     "limit": 100.0
    },
    "score_estimated": [],
-   "score": 72.5
+   "score": 72.4
   },
   {
    "code": "050025",
@@ -1860,18 +1860,18 @@
    "buy_fee": 0.12,
    "scale": 6347591513.01,
    "scale_date": "2026-09-30",
-   "nav": 5.2827,
-   "nav_date": "2026-12-04",
+   "nav": 5.2338,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.27,
    "company": "博时基金",
    "scores": {
     "fee": 69.6,
-    "tracking_error": 95.0,
+    "tracking_error": 96.0,
     "scale": 100.0,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 66.2
+   "score": 66.4
   },
   {
    "code": "031837",
@@ -1902,7 +1902,7 @@
     "scale",
     "limit"
    ],
-   "score": 65.1
+   "score": 65.3
   },
   {
    "code": "018738",
@@ -1918,18 +1918,18 @@
    "buy_fee": null,
    "scale": 2442507236.27,
    "scale_date": "2026-09-30",
-   "nav": 5.2809,
-   "nav_date": "2026-12-04",
+   "nav": 5.232,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.27,
    "company": "博时基金",
    "scores": {
     "fee": 68.4,
-    "tracking_error": 95.0,
+    "tracking_error": 96.0,
     "scale": 79.7,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 60.8
+   "score": 61.0
   },
   {
    "code": "161125",
@@ -1945,14 +1945,14 @@
    "buy_fee": 0.12,
    "scale": 1525966041.52,
    "scale_date": "2026-09-30",
-   "nav": 2.9738,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.22,
+   "nav": 2.946,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.23,
    "company": "易方达基金",
    "lof_name": "标普500LOF",
-   "lof_price": 3.134,
-   "lof_chg": 0.55,
-   "lof_premium": 5.39,
+   "lof_price": 3.124,
+   "lof_chg": -0.54,
+   "lof_premium": 6.04,
    "scores": {
     "fee": 44.3,
     "tracking_error": 100.0,
@@ -1976,18 +1976,18 @@
    "buy_fee": 0.1,
    "scale": 127123816.13,
    "scale_date": "2026-09-30",
-   "nav": 1.6309,
-   "nav_date": "2026-12-04",
+   "nav": 1.6158,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.26,
    "company": "国泰基金",
    "scores": {
     "fee": 75.9,
-    "tracking_error": 96.0,
+    "tracking_error": 97.0,
     "scale": 16.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 47.2
+   "score": 47.4
   },
   {
    "code": "006075",
@@ -2003,18 +2003,18 @@
    "buy_fee": 0.0,
    "scale": 1243166238.67,
    "scale_date": "2026-09-30",
-   "nav": 5.1103,
-   "nav_date": "2026-12-04",
+   "nav": 5.0628,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.27,
    "company": "博时基金",
    "scores": {
     "fee": 25.3,
-    "tracking_error": 95.0,
+    "tracking_error": 96.0,
     "scale": 65.3,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 46.4
+   "score": 46.6
   },
   {
    "code": "017030",
@@ -2030,9 +2030,9 @@
    "buy_fee": 0.0,
    "scale": 57632206.24,
    "scale_date": "2026-09-30",
-   "nav": 1.6113,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.25,
+   "nav": 1.5963,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.26,
    "company": "国泰基金",
    "scores": {
     "fee": 38.0,
@@ -2042,33 +2042,6 @@
    },
    "score_estimated": [],
    "score": 33.8
-  },
-  {
-   "code": "018064",
-   "name": "华夏标普500ETF发起式联接(QDII)A(人民币)",
-   "index": "SPX",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.75,
-   "buy_fee": 0.12,
-   "scale": 327121306.82,
-   "scale_date": "2026-09-30",
-   "nav": 1.6167,
-   "nav_date": "2026-12-04",
-   "tracking_error": 2.21,
-   "company": "华夏基金",
-   "scores": {
-    "fee": 75.9,
-    "tracking_error": 1.0,
-    "scale": 36.9,
-    "limit": 0.0
-   },
-   "score_estimated": [],
-   "score": 28.5
   },
   {
    "code": "012860",
@@ -2084,9 +2057,9 @@
    "buy_fee": 0.0,
    "scale": 115434431.34,
    "scale_date": "2026-09-30",
-   "nav": 2.9194,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.23,
+   "nav": 2.892,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.24,
    "company": "易方达基金",
    "scores": {
     "fee": 0.0,
@@ -2096,6 +2069,33 @@
    },
    "score_estimated": [],
    "score": 28.4
+  },
+  {
+   "code": "018064",
+   "name": "华夏标普500ETF发起式联接(QDII)A(人民币)",
+   "index": "SPX",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.75,
+   "buy_fee": 0.12,
+   "scale": 327121306.82,
+   "scale_date": "2026-09-30",
+   "nav": 1.6002,
+   "nav_date": "2026-12-07",
+   "tracking_error": 2.22,
+   "company": "华夏基金",
+   "scores": {
+    "fee": 75.9,
+    "tracking_error": 0.0,
+    "scale": 36.9,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 28.2
   },
   {
    "code": "018065",
@@ -2111,8 +2111,8 @@
    "buy_fee": 0.0,
    "scale": 165072898.61,
    "scale_date": "2026-09-30",
-   "nav": 1.5995,
-   "nav_date": "2026-12-04",
+   "nav": 1.5831,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.22,
    "company": "华夏基金",
    "scores": {
@@ -2138,13 +2138,13 @@
    "buy_fee": null,
    "scale": 8711339078.2,
    "scale_date": "2026-09-30",
-   "nav": 1.7634,
-   "nav_date": "2026-12-04",
+   "nav": 1.746,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.03,
    "company": "南方基金",
-   "price": 1.911,
-   "price_chg": 0.53,
-   "premium": 8.37,
+   "price": 1.904,
+   "price_chg": -0.73,
+   "premium": 9.05,
    "scores": {
     "fee": 100.0,
     "tracking_error": 98.3,
@@ -2168,13 +2168,13 @@
    "buy_fee": null,
    "scale": 977549238.98,
    "scale_date": "2026-09-30",
-   "nav": 1.8146,
-   "nav_date": "2026-12-04",
+   "nav": 1.7968,
+   "nav_date": "2026-12-07",
    "tracking_error": 1.01,
    "company": "国泰基金",
-   "price": 1.98,
-   "price_chg": 0.46,
-   "premium": 9.11,
+   "price": 1.972,
+   "price_chg": -0.75,
+   "premium": 9.75,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
@@ -2198,21 +2198,21 @@
    "buy_fee": null,
    "scale": 25181037712.79,
    "scale_date": "2026-09-30",
-   "nav": 2.3133,
-   "nav_date": "2026-12-04",
-   "tracking_error": 1.07,
+   "nav": 2.2906,
+   "nav_date": "2026-12-07",
+   "tracking_error": 1.08,
    "company": "博时基金",
-   "price": 2.549,
-   "price_chg": 0.55,
-   "premium": 10.19,
+   "price": 2.54,
+   "price_chg": -0.59,
+   "premium": 10.89,
    "scores": {
     "fee": 0.0,
-    "tracking_error": 94.8,
+    "tracking_error": 93.9,
     "scale": 100.0,
     "limit": null
    },
    "score_estimated": [],
-   "score": 64.9
+   "score": 64.6
   },
   {
    "code": "159655",
@@ -2228,13 +2228,13 @@
    "buy_fee": null,
    "scale": 4171377744.31,
    "scale_date": "2026-09-30",
-   "nav": 1.7731,
-   "nav_date": "2026-12-04",
+   "nav": 1.754,
+   "nav_date": "2026-12-07",
    "tracking_error": 2.16,
    "company": "华夏基金",
-   "price": 1.923,
-   "price_chg": 0.68,
-   "premium": 8.45,
+   "price": 1.914,
+   "price_chg": -0.67,
+   "premium": 9.12,
    "scores": {
     "fee": 100.0,
     "tracking_error": 0.0,
@@ -2614,8 +2614,8 @@
   "tracking_error_failed": [
    "030171",
    "030178",
-   "030959",
    "031065",
+   "030959",
    "031837"
   ],
   "etf_quote_missing": [],
