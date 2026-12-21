@@ -1,6 +1,24 @@
 {
  "records": [
   {
+   "code": "030178",
+   "name": "天弘纳斯达克100指数发起(QDII)T",
+   "index": "NDX100",
+   "direction": "tightened",
+   "from": "不限额",
+   "to": "额度未公布",
+   "at": "2026-12-21 11:30:02"
+  },
+  {
+   "code": "030911",
+   "name": "华安纳斯达克100ETF联接(QDII)T",
+   "index": "NDX100",
+   "direction": "suspended",
+   "from": "额度未公布",
+   "to": "暂停申购",
+   "at": "2026-12-21 11:30:02"
+  },
+  {
    "code": "031837",
    "name": "博时标普500ETF联接T(人民币)",
    "index": "SPX",
