@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24 19:30:01",
- "limit_captured_at": "2026-12-24 19:30:01",
- "updated_at_beijing": "2026-12-25 11:30:01",
- "limit_captured_at_beijing": "2026-12-25 11:30:01",
+ "updated_at": "2026-12-24 22:30:01",
+ "limit_captured_at": "2026-12-24 22:30:01",
+ "updated_at_beijing": "2026-12-25 14:30:01",
+ "limit_captured_at_beijing": "2026-12-25 14:30:01",
  "local_tz_matches_beijing": false,
  "weights": {
   "fee": 0.25,
@@ -67,12 +67,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 71.0,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 71.0
   },
   {
    "code": "016452",
@@ -99,12 +94,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 70.9,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 70.9
   },
   {
    "code": "021000",
@@ -131,12 +121,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 68.4,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 68.4
   },
   {
    "code": "018043",
@@ -190,12 +175,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 66.9,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 66.9
   },
   {
    "code": "030959",
@@ -251,12 +231,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 66.5,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 66.5
   },
   {
    "code": "161130",
@@ -277,9 +252,9 @@
    "tracking_error": 1.57,
    "company": "易方达基金",
    "lof_name": "纳斯达克100LOF",
-   "lof_price": 4.598,
-   "lof_chg": 0.13,
-   "lof_premium": 9.77,
+   "lof_price": 4.604,
+   "lof_chg": 0.26,
+   "lof_premium": 9.91,
    "scores": {
     "fee": 82.4,
     "tracking_error": 62.8,
@@ -341,12 +316,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 63.6,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 63.6
   },
   {
    "code": "014978",
@@ -427,12 +397,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 62.5,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 62.5
   },
   {
    "code": "018966",
@@ -513,12 +478,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 59.4,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 59.4
   },
   {
    "code": "019172",
@@ -572,12 +532,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 59.3,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 59.3
   },
   {
    "code": "019736",
@@ -604,12 +559,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 59.0,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 59.0
   },
   {
    "code": "019547",
@@ -750,12 +700,7 @@
    "score_estimated": [
     "scale"
    ],
-   "score": 56.8,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 56.8
   },
   {
    "code": "031611",
@@ -867,12 +812,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 52.4,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 52.4
   },
   {
    "code": "030178",
@@ -959,12 +899,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 52.1,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 52.1
   },
   {
    "code": "019525",
@@ -991,12 +926,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 51.0,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 51.0
   },
   {
    "code": "016057",
@@ -1052,12 +982,7 @@
    "score_estimated": [
     "scale"
    ],
-   "score": 50.9,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 50.9
   },
   {
    "code": "024237",
@@ -1111,12 +1036,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 49.6,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "额度未公布",
-    "curr_label": "暂停申购"
-   }
+   "score": 49.6
   },
   {
    "code": "018967",
@@ -1170,12 +1090,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 47.8,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 47.8
   },
   {
    "code": "012870",
@@ -1229,12 +1144,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 46.3,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 46.3
   },
   {
    "code": "019173",
@@ -1288,12 +1198,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 45.9,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 45.9
   },
   {
    "code": "031065",
@@ -1403,12 +1308,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 43.4,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "5 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 43.4
   },
   {
    "code": "015299",
@@ -1462,12 +1362,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 34.6,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 34.6
   },
   {
    "code": "015300",
@@ -1521,12 +1416,7 @@
     "limit": 50.0
    },
    "score_estimated": [],
-   "score": 22.5,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 22.5
   },
   {
    "code": "159501",
@@ -1546,9 +1436,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.0,
    "company": "嘉实基金",
-   "price": 2.079,
-   "price_chg": -0.05,
-   "premium": 18.9,
+   "price": 2.08,
+   "price_chg": 0.0,
+   "premium": 18.95,
    "scores": {
     "fee": 100.0,
     "tracking_error": 98.4,
@@ -1666,9 +1556,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.02,
    "company": "汇添富基金",
-   "price": 2.391,
-   "price_chg": 0.25,
-   "premium": 17.47,
+   "price": 2.386,
+   "price_chg": 0.04,
+   "premium": 17.23,
    "scores": {
     "fee": 87.5,
     "tracking_error": 96.7,
@@ -1696,9 +1586,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.04,
    "company": "博时基金",
-   "price": 2.453,
-   "price_chg": 0.12,
-   "premium": 17.41,
+   "price": 2.45,
+   "price_chg": 0.0,
+   "premium": 17.26,
    "scores": {
     "fee": 87.5,
     "tracking_error": 95.1,
@@ -1726,9 +1616,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.04,
    "company": "华安基金",
-   "price": 2.479,
-   "price_chg": -0.24,
-   "premium": 17.13,
+   "price": 2.481,
+   "price_chg": -0.16,
+   "premium": 17.22,
    "scores": {
     "fee": 50.0,
     "tracking_error": 95.1,
@@ -1756,9 +1646,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 0.98,
    "company": "富国基金",
-   "price": 2.089,
-   "price_chg": 0.1,
-   "premium": 17.82,
+   "price": 2.087,
+   "price_chg": 0.0,
+   "premium": 17.7,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
@@ -1786,9 +1676,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.01,
    "company": "广发基金",
-   "price": 1.66,
-   "price_chg": -0.12,
-   "premium": 19.38,
+   "price": 1.665,
+   "price_chg": 0.18,
+   "premium": 19.74,
    "scores": {
     "fee": 0.0,
     "tracking_error": 97.6,
@@ -1816,9 +1706,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.03,
    "company": "大成基金",
-   "price": 1.802,
-   "price_chg": -0.06,
-   "premium": 16.27,
+   "price": 1.803,
+   "price_chg": 0.0,
+   "premium": 16.34,
    "scores": {
     "fee": 0.0,
     "tracking_error": 95.9,
@@ -1876,9 +1766,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 2.21,
    "company": "华夏基金",
-   "price": 2.755,
-   "price_chg": -0.47,
-   "premium": 18.58,
+   "price": 2.765,
+   "price_chg": -0.11,
+   "premium": 19.01,
    "scores": {
     "fee": 50.0,
     "tracking_error": 0.0,
@@ -1988,9 +1878,9 @@
    "tracking_error": 1.24,
    "company": "易方达基金",
    "lof_name": "标普500LOF",
-   "lof_price": 3.19,
-   "lof_chg": 0.63,
-   "lof_premium": 6.09,
+   "lof_price": 3.192,
+   "lof_chg": 0.69,
+   "lof_premium": 6.15,
    "scores": {
     "fee": 44.3,
     "tracking_error": 100.0,
@@ -2236,9 +2126,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.03,
    "company": "南方基金",
-   "price": 1.956,
-   "price_chg": 0.46,
-   "premium": 9.64,
+   "price": 1.959,
+   "price_chg": 0.62,
+   "premium": 9.81,
    "scores": {
     "fee": 100.0,
     "tracking_error": 98.3,
@@ -2266,9 +2156,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.01,
    "company": "国泰基金",
-   "price": 2.046,
-   "price_chg": 0.89,
-   "premium": 11.46,
+   "price": 2.063,
+   "price_chg": 1.73,
+   "premium": 12.38,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
@@ -2296,9 +2186,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 1.08,
    "company": "博时基金",
-   "price": 2.609,
-   "price_chg": 0.38,
-   "premium": 11.48,
+   "price": 2.607,
+   "price_chg": 0.31,
+   "premium": 11.39,
    "scores": {
     "fee": 0.0,
     "tracking_error": 94.1,
@@ -2326,9 +2216,9 @@
    "nav_date": "2026-12-23",
    "tracking_error": 2.19,
    "company": "华夏基金",
-   "price": 1.989,
-   "price_chg": 0.1,
-   "premium": 10.38,
+   "price": 1.994,
+   "price_chg": 0.35,
+   "premium": 10.66,
    "scores": {
     "fee": 100.0,
     "tracking_error": 0.0,
@@ -2339,184 +2229,7 @@
    "score": 48.2
   }
  ],
- "changes": [
-  {
-   "code": "006479",
-   "name": "广发纳指100ETF联接人民币(QDII)C",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "000834",
-   "name": "大成纳斯达克100ETF联接(QDII)A",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "008971",
-   "name": "大成纳斯达克100ETF联接(QDII)C",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "012752",
-   "name": "建信纳斯达克100指数(QDII)C人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "016452",
-   "name": "南方纳斯达克100指数发起(QDII)A",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "016453",
-   "name": "南方纳斯达克100指数发起(QDII)C",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019441",
-   "name": "万家纳斯达克100指数发起式(QDII)A",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019442",
-   "name": "万家纳斯达克100指数发起式(QDII)C",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019524",
-   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019525",
-   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)C",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019737",
-   "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "021000",
-   "name": "南方纳斯达克100指数发起(QDII)I",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019736",
-   "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "021778",
-   "name": "广发纳指100ETF联接(QDII)人民币F",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  },
-  {
-   "code": "022664",
-   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "022525",
-   "name": "天弘纳斯达克100指数发起(QDII)D",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  },
-  {
-   "code": "023422",
-   "name": "建信纳斯达克100指数(QDII)D人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "032025",
-   "name": "南方纳斯达克100指数发起(QDII)T",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  },
-  {
-   "code": "032048",
-   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "额度未公布",
-   "to": "暂停申购"
-  },
-  {
-   "code": "160213",
-   "name": "国泰纳斯达克100指数",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "270042",
-   "name": "广发纳指100ETF联接人民币(QDII)A",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "5 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "539001",
-   "name": "建信纳斯达克100指数(QDII)A人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  }
- ],
+ "changes": [],
  "history": [
   {
    "code": "539001",
