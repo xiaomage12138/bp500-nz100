@@ -1,8 +1,8 @@
 window.FUND_DATA = {
- "updated_at": "2026-12-30 19:30:01",
- "limit_captured_at": "2026-12-30 19:30:01",
- "updated_at_beijing": "2026-12-31 11:30:01",
- "limit_captured_at_beijing": "2026-12-31 11:30:01",
+ "updated_at": "2026-12-30 22:30:01",
+ "limit_captured_at": "2026-12-30 22:30:01",
+ "updated_at_beijing": "2026-12-31 14:30:01",
+ "limit_captured_at_beijing": "2026-12-31 14:30:01",
  "local_tz_matches_beijing": false,
  "weights": {
   "fee": 0.25,
@@ -34,13 +34,13 @@ window.FUND_DATA = {
    "tracking_error": 1.0,
    "company": "广发基金",
    "scores": {
-    "fee": 35.3,
+    "fee": 31.3,
     "tracking_error": 99.4,
     "scale": 100.0,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 77.3
+   "score": 76.4
   },
   {
    "code": "160213",
@@ -61,13 +61,13 @@ window.FUND_DATA = {
    "tracking_error": 1.11,
    "company": "国泰基金",
    "scores": {
-    "fee": 35.3,
+    "fee": 31.3,
     "tracking_error": 92.4,
     "scale": 76.8,
     "limit": 100.0
    },
    "score_estimated": [],
-   "score": 76.1
+   "score": 75.1
   },
   {
    "code": "000834",
@@ -88,45 +88,13 @@ window.FUND_DATA = {
    "tracking_error": 1.04,
    "company": "大成基金",
    "scores": {
-    "fee": 35.3,
+    "fee": 31.3,
     "tracking_error": 96.8,
     "scale": 85.5,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 73.1
-  },
-  {
-   "code": "016452",
-   "name": "南方纳斯达克100指数发起(QDII)A",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "限大额",
-   "status_mark": "限大额(单日累计购买上限2元。)",
-   "daily_limit": 2.0,
-   "limit_type": "limited",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.65,
-   "buy_fee": 0.12,
-   "scale": 6732310587.87,
-   "scale_date": "2026-09-30",
-   "nav": 2.1365,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.51,
-   "company": "南方基金",
-   "scores": {
-    "fee": 76.5,
-    "tracking_error": 66.9,
-    "scale": 90.4,
-    "limit": 45.8
-   },
-   "score_estimated": [],
-   "score": 69.9,
-   "limit_change": {
-    "direction": "tightened",
-    "prev_label": "10 元/日",
-    "curr_label": "2 元/日"
-   }
+   "score": 72.1
   },
   {
    "code": "006479",
@@ -147,40 +115,40 @@ window.FUND_DATA = {
    "tracking_error": 1.0,
    "company": "广发基金",
    "scores": {
-    "fee": 11.8,
+    "fee": 10.4,
     "tracking_error": 99.4,
     "scale": 89.7,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 68.9
+   "score": 68.5
   },
   {
-   "code": "019524",
-   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
+   "code": "016452",
+   "name": "南方纳斯达克100指数发起(QDII)A",
    "index": "NDX100",
    "is_etf": false,
    "status": "限大额",
-   "status_mark": "限大额(单日累计购买上限5元。)",
-   "daily_limit": 5.0,
+   "status_mark": "限大额(单日累计购买上限2元。)",
+   "daily_limit": 2.0,
    "limit_type": "limited",
    "limit_crosscheck": "confirmed",
    "annual_fee": 0.65,
    "buy_fee": 0.12,
-   "scale": 812217453.13,
+   "scale": 6732310587.87,
    "scale_date": "2026-09-30",
-   "nav": 1.5433,
+   "nav": 2.1365,
    "nav_date": "2026-12-29",
-   "tracking_error": 1.69,
-   "company": "华泰柏瑞基金",
+   "tracking_error": 1.51,
+   "company": "南方基金",
    "scores": {
-    "fee": 76.5,
-    "tracking_error": 55.4,
-    "scale": 56.5,
-    "limit": 74.7
+    "fee": 67.7,
+    "tracking_error": 66.9,
+    "scale": 90.4,
+    "limit": 45.8
    },
    "score_estimated": [],
-   "score": 65.8
+   "score": 67.7
   },
   {
    "code": "016453",
@@ -201,49 +169,17 @@ window.FUND_DATA = {
    "tracking_error": 1.51,
    "company": "南方基金",
    "scores": {
-    "fee": 64.7,
+    "fee": 57.3,
     "tracking_error": 66.9,
     "scale": 84.4,
     "limit": 45.8
    },
    "score_estimated": [],
-   "score": 65.5,
-   "limit_change": {
-    "direction": "tightened",
-    "prev_label": "10 元/日",
-    "curr_label": "2 元/日"
-   }
+   "score": 63.6
   },
   {
-   "code": "040046",
-   "name": "华安纳斯达克100ETF联接(QDII)A",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.8,
-   "buy_fee": 0.12,
-   "scale": 6339118080.3,
-   "scale_date": "2026-09-30",
-   "nav": 7.6187,
-   "nav_date": "2026-12-29",
-   "tracking_error": 0.99,
-   "company": "华安基金",
-   "scores": {
-    "fee": 58.8,
-    "tracking_error": 100.0,
-    "scale": 89.4,
-    "limit": 0.0
-   },
-   "score_estimated": [],
-   "score": 62.1
-  },
-  {
-   "code": "019441",
-   "name": "万家纳斯达克100指数发起式(QDII)A",
+   "code": "019524",
+   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
    "index": "NDX100",
    "is_etf": false,
    "status": "限大额",
@@ -252,25 +188,25 @@ window.FUND_DATA = {
    "limit_type": "limited",
    "limit_crosscheck": "confirmed",
    "annual_fee": 0.65,
-   "buy_fee": 0.1,
-   "scale": 1485853831.06,
+   "buy_fee": 0.12,
+   "scale": 812217453.13,
    "scale_date": "2026-09-30",
-   "nav": 1.5786,
+   "nav": 1.5433,
    "nav_date": "2026-12-29",
-   "tracking_error": 2.29,
-   "company": "万家基金",
+   "tracking_error": 1.69,
+   "company": "华泰柏瑞基金",
    "scores": {
-    "fee": 76.5,
-    "tracking_error": 17.2,
-    "scale": 66.2,
+    "fee": 67.7,
+    "tracking_error": 55.4,
+    "scale": 56.5,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 58.7
+   "score": 63.6
   },
   {
-   "code": "539001",
-   "name": "建信纳斯达克100指数(QDII)A人民币",
+   "code": "023422",
+   "name": "建信纳斯达克100指数(QDII)D人民币",
    "index": "NDX100",
    "is_etf": false,
    "status": "限大额",
@@ -278,22 +214,22 @@ window.FUND_DATA = {
    "daily_limit": 10.0,
    "limit_type": "limited",
    "limit_crosscheck": "confirmed",
-   "annual_fee": 1.0,
-   "buy_fee": 0.12,
-   "scale": 4374353271.19,
+   "annual_fee": 0.34,
+   "buy_fee": 0.0,
+   "scale": 115346292.42,
    "scale_date": "2026-09-30",
-   "nav": 3.2279,
+   "nav": 3.1353,
    "nav_date": "2026-12-29",
    "tracking_error": 2.32,
    "company": "建信基金",
    "scores": {
-    "fee": 35.3,
+    "fee": 100.0,
     "tracking_error": 15.3,
-    "scale": 83.5,
+    "scale": 25.3,
     "limit": 100.0
    },
    "score_estimated": [],
-   "score": 58.5
+   "score": 60.1
   },
   {
    "code": "008971",
@@ -332,7 +268,7 @@ window.FUND_DATA = {
    "daily_limit": null,
    "limit_type": "unknown",
    "limit_crosscheck": "unavailable",
-   "annual_fee": 0.45,
+   "annual_fee": 0.34,
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
@@ -350,7 +286,95 @@ window.FUND_DATA = {
     "scale",
     "limit"
    ],
-   "score": 58.3
+   "score": 58.2
+  },
+  {
+   "code": "161130",
+   "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.34,
+   "buy_fee": 0.12,
+   "scale": 1741351164.38,
+   "scale_date": "2026-09-30",
+   "nav": 4.1693,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.56,
+   "company": "易方达基金",
+   "lof_name": "纳斯达克100LOF",
+   "lof_price": 4.478,
+   "lof_chg": -1.1,
+   "lof_premium": 7.4,
+   "scores": {
+    "fee": 100.0,
+    "tracking_error": 63.7,
+    "scale": 68.7,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 58.1
+  },
+  {
+   "code": "019441",
+   "name": "万家纳斯达克100指数发起式(QDII)A",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "限大额",
+   "status_mark": "限大额(单日累计购买上限5元。)",
+   "daily_limit": 5.0,
+   "limit_type": "limited",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.65,
+   "buy_fee": 0.1,
+   "scale": 1485853831.06,
+   "scale_date": "2026-09-30",
+   "nav": 1.5786,
+   "nav_date": "2026-12-29",
+   "tracking_error": 2.29,
+   "company": "万家基金",
+   "scores": {
+    "fee": 67.7,
+    "tracking_error": 17.2,
+    "scale": 66.2,
+    "limit": 74.7
+   },
+   "score_estimated": [],
+   "score": 56.5
+  },
+  {
+   "code": "030178",
+   "name": "天弘纳斯达克100指数发起(QDII)T",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "限大额",
+   "status_mark": "",
+   "daily_limit": null,
+   "limit_type": "unknown",
+   "limit_crosscheck": "unavailable",
+   "annual_fee": 0.34,
+   "buy_fee": null,
+   "scale": null,
+   "scale_date": "--",
+   "nav": 1.9023,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.63,
+   "company": "天弘基金",
+   "scores": {
+    "fee": 100.0,
+    "tracking_error": 59.2,
+    "scale": null,
+    "limit": null
+   },
+   "score_estimated": [
+    "scale",
+    "limit"
+   ],
+   "score": 56.3
   },
   {
    "code": "019525",
@@ -371,42 +395,13 @@ window.FUND_DATA = {
    "tracking_error": 1.69,
    "company": "华泰柏瑞基金",
    "scores": {
-    "fee": 47.1,
+    "fee": 41.7,
     "tracking_error": 55.4,
     "scale": 51.7,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 57.2
-  },
-  {
-   "code": "030171",
-   "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.45,
-   "buy_fee": null,
-   "scale": null,
-   "scale_date": "--",
-   "nav": 1.985,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.62,
-   "company": "博时基金",
-   "scores": {
-    "fee": 100.0,
-    "tracking_error": 59.9,
-    "scale": null,
-    "limit": 0.0
-   },
-   "score_estimated": [
-    "scale"
-   ],
-   "score": 56.5
+   "score": 55.9
   },
   {
    "code": "021000",
@@ -427,7 +422,7 @@ window.FUND_DATA = {
    "tracking_error": 1.52,
    "company": "南方基金",
    "scores": {
-    "fee": 75.3,
+    "fee": 66.7,
     "tracking_error": 66.2,
     "scale": 82.4,
     "limit": null
@@ -435,38 +430,11 @@ window.FUND_DATA = {
    "score_estimated": [
     "limit"
    ],
-   "score": 56.0
+   "score": 53.8
   },
   {
-   "code": "018043",
-   "name": "天弘纳斯达克100指数发起(QDII)A",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.6,
-   "buy_fee": 0.1,
-   "scale": 3243965528.48,
-   "scale_date": "2026-09-30",
-   "nav": 1.9027,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.63,
-   "company": "天弘基金",
-   "scores": {
-    "fee": 82.4,
-    "tracking_error": 59.2,
-    "scale": 78.7,
-    "limit": 0.0
-   },
-   "score_estimated": [],
-   "score": 55.1
-  },
-  {
-   "code": "030574",
-   "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+   "code": "030171",
+   "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
    "index": "NDX100",
    "is_etf": false,
    "status": "暂停申购",
@@ -478,20 +446,20 @@ window.FUND_DATA = {
    "buy_fee": null,
    "scale": null,
    "scale_date": "--",
-   "nav": 1.5219,
+   "nav": 1.985,
    "nav_date": "2026-12-29",
-   "tracking_error": 1.76,
-   "company": "汇添富基金",
+   "tracking_error": 1.62,
+   "company": "博时基金",
    "scores": {
-    "fee": 100.0,
-    "tracking_error": 51.0,
+    "fee": 88.5,
+    "tracking_error": 59.9,
     "scale": null,
     "limit": 0.0
    },
    "score_estimated": [
     "scale"
    ],
-   "score": 54.3
+   "score": 53.6
   },
   {
    "code": "030959",
@@ -512,7 +480,7 @@ window.FUND_DATA = {
    "tracking_error": 1.0,
    "company": "广发基金",
    "scores": {
-    "fee": 51.8,
+    "fee": 45.8,
     "tracking_error": 99.4,
     "scale": null,
     "limit": 0.0
@@ -520,11 +488,11 @@ window.FUND_DATA = {
    "score_estimated": [
     "scale"
    ],
-   "score": 54.3
+   "score": 52.8
   },
   {
-   "code": "161130",
-   "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
+   "code": "018043",
+   "name": "天弘纳斯达克100指数发起(QDII)A",
    "index": "NDX100",
    "is_etf": false,
    "status": "暂停申购",
@@ -533,25 +501,50 @@ window.FUND_DATA = {
    "limit_type": "suspended",
    "limit_crosscheck": "confirmed",
    "annual_fee": 0.6,
-   "buy_fee": 0.12,
-   "scale": 1741351164.38,
+   "buy_fee": 0.1,
+   "scale": 3243965528.48,
    "scale_date": "2026-09-30",
-   "nav": 4.1693,
+   "nav": 1.9027,
    "nav_date": "2026-12-29",
-   "tracking_error": 1.56,
-   "company": "易方达基金",
-   "lof_name": "纳斯达克100LOF",
-   "lof_price": 4.484,
-   "lof_chg": -0.97,
-   "lof_premium": 7.55,
+   "tracking_error": 1.63,
+   "company": "天弘基金",
    "scores": {
-    "fee": 82.4,
-    "tracking_error": 63.7,
-    "scale": 68.7,
+    "fee": 72.9,
+    "tracking_error": 59.2,
+    "scale": 78.7,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 53.7
+   "score": 52.7
+  },
+  {
+   "code": "030574",
+   "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "unavailable",
+   "annual_fee": 0.45,
+   "buy_fee": null,
+   "scale": null,
+   "scale_date": "--",
+   "nav": 1.5219,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.76,
+   "company": "汇添富基金",
+   "scores": {
+    "fee": 88.5,
+    "tracking_error": 51.0,
+    "scale": null,
+    "limit": 0.0
+   },
+   "score_estimated": [
+    "scale"
+   ],
+   "score": 51.4
   },
   {
    "code": "016532",
@@ -572,13 +565,13 @@ window.FUND_DATA = {
    "tracking_error": 1.62,
    "company": "嘉实基金",
    "scores": {
-    "fee": 82.4,
+    "fee": 72.9,
     "tracking_error": 59.9,
     "scale": 70.9,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 53.3
+   "score": 50.9
   },
   {
    "code": "022664",
@@ -599,70 +592,13 @@ window.FUND_DATA = {
    "tracking_error": 1.69,
    "company": "华泰柏瑞基金",
    "scores": {
-    "fee": 64.7,
+    "fee": 57.3,
     "tracking_error": 55.4,
     "scale": 15.3,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 52.5
-  },
-  {
-   "code": "030178",
-   "name": "天弘纳斯达克100指数发起(QDII)T",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "限大额",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "unknown",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.6,
-   "buy_fee": null,
-   "scale": null,
-   "scale_date": "--",
-   "nav": 1.9023,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.63,
-   "company": "天弘基金",
-   "scores": {
-    "fee": 82.4,
-    "tracking_error": 59.2,
-    "scale": null,
-    "limit": null
-   },
-   "score_estimated": [
-    "scale",
-    "limit"
-   ],
-   "score": 52.0
-  },
-  {
-   "code": "016055",
-   "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.65,
-   "buy_fee": 0.1,
-   "scale": 1456683608.04,
-   "scale_date": "2026-09-30",
-   "nav": 1.985,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.62,
-   "company": "博时基金",
-   "scores": {
-    "fee": 76.5,
-    "tracking_error": 59.9,
-    "scale": 65.9,
-    "limit": 0.0
-   },
-   "score_estimated": [],
-   "score": 50.6
+   "score": 50.7
   },
   {
    "code": "014978",
@@ -683,13 +619,40 @@ window.FUND_DATA = {
    "tracking_error": 0.99,
    "company": "华安基金",
    "scores": {
-    "fee": 35.3,
+    "fee": 31.3,
     "tracking_error": 100.0,
     "scale": 66.5,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 50.5
+   "score": 49.5
+  },
+  {
+   "code": "016055",
+   "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.65,
+   "buy_fee": 0.1,
+   "scale": 1456683608.04,
+   "scale_date": "2026-09-30",
+   "nav": 1.985,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.62,
+   "company": "博时基金",
+   "scores": {
+    "fee": 67.7,
+    "tracking_error": 59.9,
+    "scale": 65.9,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 48.4
   },
   {
    "code": "019442",
@@ -710,13 +673,13 @@ window.FUND_DATA = {
    "tracking_error": 2.28,
    "company": "万家基金",
    "scores": {
-    "fee": 52.9,
+    "fee": 46.9,
     "tracking_error": 17.8,
     "scale": 54.1,
     "limit": 74.7
    },
    "score_estimated": [],
-   "score": 49.9
+   "score": 48.4
   },
   {
    "code": "018966",
@@ -737,17 +700,17 @@ window.FUND_DATA = {
    "tracking_error": 1.76,
    "company": "汇添富基金",
    "scores": {
-    "fee": 76.5,
+    "fee": 67.7,
     "tracking_error": 51.0,
     "scale": 71.2,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 49.7
+   "score": 47.5
   },
   {
-   "code": "032048",
-   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+   "code": "022525",
+   "name": "天弘纳斯达克100指数发起(QDII)D",
    "index": "NDX100",
    "is_etf": false,
    "status": "限大额",
@@ -755,25 +718,24 @@ window.FUND_DATA = {
    "daily_limit": null,
    "limit_type": "unknown",
    "limit_crosscheck": "unavailable",
-   "annual_fee": 0.65,
+   "annual_fee": 0.34,
    "buy_fee": null,
-   "scale": null,
-   "scale_date": "--",
-   "nav": 1.5404,
+   "scale": 162210528.09,
+   "scale_date": "2026-09-30",
+   "nav": 1.8814,
    "nav_date": "2026-12-29",
-   "tracking_error": 1.69,
-   "company": "华泰柏瑞基金",
+   "tracking_error": 1.63,
+   "company": "天弘基金",
    "scores": {
-    "fee": 76.5,
-    "tracking_error": 55.4,
-    "scale": null,
+    "fee": 100.0,
+    "tracking_error": 59.2,
+    "scale": 30.7,
     "limit": null
    },
    "score_estimated": [
-    "scale",
     "limit"
    ],
-   "score": 49.5
+   "score": 47.5
   },
   {
    "code": "018044",
@@ -794,13 +756,13 @@ window.FUND_DATA = {
    "tracking_error": 1.63,
    "company": "天弘基金",
    "scores": {
-    "fee": 58.8,
+    "fee": 52.1,
     "tracking_error": 59.2,
     "scale": 78.3,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 49.1
+   "score": 47.4
   },
   {
    "code": "012752",
@@ -830,31 +792,34 @@ window.FUND_DATA = {
    "score": 47.2
   },
   {
-   "code": "019172",
-   "name": "摩根纳斯达克100指数(QDII)人民币A",
+   "code": "032048",
+   "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
    "index": "NDX100",
    "is_etf": false,
-   "status": "暂停申购",
+   "status": "限大额",
    "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "mismatch",
-   "annual_fee": 0.6,
-   "buy_fee": 0.12,
-   "scale": 3202583178.65,
-   "scale_date": "2026-09-30",
-   "nav": 1.6365,
+   "daily_limit": null,
+   "limit_type": "unknown",
+   "limit_crosscheck": "unavailable",
+   "annual_fee": 0.65,
+   "buy_fee": null,
+   "scale": null,
+   "scale_date": "--",
+   "nav": 1.5404,
    "nav_date": "2026-12-29",
-   "tracking_error": 2.14,
-   "company": "摩根基金(中国)",
+   "tracking_error": 1.69,
+   "company": "华泰柏瑞基金",
    "scores": {
-    "fee": 82.4,
-    "tracking_error": 26.8,
-    "scale": 78.5,
-    "limit": 0.0
+    "fee": 67.7,
+    "tracking_error": 55.4,
+    "scale": null,
+    "limit": null
    },
-   "score_estimated": [],
-   "score": 46.9
+   "score_estimated": [
+    "scale",
+    "limit"
+   ],
+   "score": 47.2
   },
   {
    "code": "021778",
@@ -875,7 +840,7 @@ window.FUND_DATA = {
    "tracking_error": 1.01,
    "company": "广发基金",
    "scores": {
-    "fee": 14.1,
+    "fee": 12.5,
     "tracking_error": 98.7,
     "scale": 74.3,
     "limit": null
@@ -883,7 +848,34 @@ window.FUND_DATA = {
    "score_estimated": [
     "limit"
    ],
-   "score": 46.8
+   "score": 46.4
+  },
+  {
+   "code": "019172",
+   "name": "摩根纳斯达克100指数(QDII)人民币A",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "mismatch",
+   "annual_fee": 0.6,
+   "buy_fee": 0.12,
+   "scale": 3202583178.65,
+   "scale_date": "2026-09-30",
+   "nav": 1.6365,
+   "nav_date": "2026-12-29",
+   "tracking_error": 2.14,
+   "company": "摩根基金(中国)",
+   "scores": {
+    "fee": 72.9,
+    "tracking_error": 26.8,
+    "scale": 78.5,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 44.5
   },
   {
    "code": "019736",
@@ -904,45 +896,42 @@ window.FUND_DATA = {
    "tracking_error": 1.87,
    "company": "宝盈基金",
    "scores": {
-    "fee": 76.5,
+    "fee": 67.7,
     "tracking_error": 43.9,
     "scale": 65.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 46.5,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
+   "score": 44.3
   },
   {
-   "code": "019547",
-   "name": "招商纳斯达克100ETF发起式联接(QDII)A",
+   "code": "030911",
+   "name": "华安纳斯达克100ETF联接(QDII)T",
    "index": "NDX100",
    "is_etf": false,
    "status": "暂停申购",
    "status_mark": "",
    "daily_limit": 0,
    "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 0.65,
-   "buy_fee": 0.12,
-   "scale": 2323002912.2,
-   "scale_date": "2026-09-30",
-   "nav": 1.4803,
+   "limit_crosscheck": "unavailable",
+   "annual_fee": 0.34,
+   "buy_fee": null,
+   "scale": null,
+   "scale_date": "--",
+   "nav": 7.6187,
    "nav_date": "2026-12-29",
-   "tracking_error": 2.05,
-   "company": "招商基金",
+   "tracking_error": 2.4,
+   "company": "华安基金",
    "scores": {
-    "fee": 76.5,
-    "tracking_error": 32.5,
-    "scale": 73.3,
+    "fee": 100.0,
+    "tracking_error": 10.2,
+    "scale": null,
     "limit": 0.0
    },
-   "score_estimated": [],
-   "score": 45.6
+   "score_estimated": [
+    "scale"
+   ],
+   "score": 44.0
   },
   {
    "code": "016533",
@@ -963,13 +952,40 @@ window.FUND_DATA = {
    "tracking_error": 1.62,
    "company": "嘉实基金",
    "scores": {
-    "fee": 52.9,
+    "fee": 46.9,
     "tracking_error": 59.9,
     "scale": 66.7,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 44.9
+   "score": 43.4
+  },
+  {
+   "code": "019547",
+   "name": "招商纳斯达克100ETF发起式联接(QDII)A",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "confirmed",
+   "annual_fee": 0.65,
+   "buy_fee": 0.12,
+   "scale": 2323002912.2,
+   "scale_date": "2026-09-30",
+   "nav": 1.4803,
+   "nav_date": "2026-12-29",
+   "tracking_error": 2.05,
+   "company": "招商基金",
+   "scores": {
+    "fee": 67.7,
+    "tracking_error": 32.5,
+    "scale": 73.3,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 43.4
   },
   {
    "code": "031611",
@@ -990,7 +1006,7 @@ window.FUND_DATA = {
    "tracking_error": 2.05,
    "company": "招商基金",
    "scores": {
-    "fee": 76.5,
+    "fee": 67.7,
     "tracking_error": 32.5,
     "scale": null,
     "limit": 0.0
@@ -998,36 +1014,7 @@ window.FUND_DATA = {
    "score_estimated": [
     "scale"
    ],
-   "score": 43.8
-  },
-  {
-   "code": "030911",
-   "name": "华安纳斯达克100ETF联接(QDII)T",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.56,
-   "buy_fee": null,
-   "scale": null,
-   "scale_date": "--",
-   "nav": 7.6187,
-   "nav_date": "2026-12-29",
-   "tracking_error": 2.4,
-   "company": "华安基金",
-   "scores": {
-    "fee": 87.1,
-    "tracking_error": 10.2,
-    "scale": null,
-    "limit": 0.0
-   },
-   "score_estimated": [
-    "scale"
-   ],
-   "score": 40.9
+   "score": 41.5
   },
   {
    "code": "021773",
@@ -1048,13 +1035,13 @@ window.FUND_DATA = {
    "tracking_error": 1.76,
    "company": "汇添富基金",
    "scores": {
-    "fee": 64.7,
+    "fee": 57.3,
     "tracking_error": 51.0,
     "scale": 47.6,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 40.8
+   "score": 39.0
   },
   {
    "code": "016057",
@@ -1075,13 +1062,13 @@ window.FUND_DATA = {
    "tracking_error": 1.62,
    "company": "博时基金",
    "scores": {
-    "fee": 41.2,
+    "fee": 36.5,
     "tracking_error": 59.9,
     "scale": 53.4,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 38.6
+   "score": 37.5
   },
   {
    "code": "031256",
@@ -1102,7 +1089,7 @@ window.FUND_DATA = {
    "tracking_error": 2.4,
    "company": "万家基金",
    "scores": {
-    "fee": 76.5,
+    "fee": 67.7,
     "tracking_error": 10.2,
     "scale": null,
     "limit": null
@@ -1111,7 +1098,7 @@ window.FUND_DATA = {
     "scale",
     "limit"
    ],
-   "score": 38.2
+   "score": 36.0
   },
   {
    "code": "024237",
@@ -1132,42 +1119,13 @@ window.FUND_DATA = {
    "tracking_error": 1.62,
    "company": "博时基金",
    "scores": {
-    "fee": 58.8,
+    "fee": 52.1,
     "tracking_error": 59.9,
     "scale": 30.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 37.4
-  },
-  {
-   "code": "022525",
-   "name": "天弘纳斯达克100指数发起(QDII)D",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "限大额",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "unknown",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.8,
-   "buy_fee": null,
-   "scale": 162210528.09,
-   "scale_date": "2026-09-30",
-   "nav": 1.8814,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.63,
-   "company": "天弘基金",
-   "scores": {
-    "fee": 58.8,
-    "tracking_error": 59.2,
-    "scale": 30.7,
-    "limit": null
-   },
-   "score_estimated": [
-    "limit"
-   ],
-   "score": 37.2
+   "score": 35.7
   },
   {
    "code": "018967",
@@ -1188,13 +1146,13 @@ window.FUND_DATA = {
    "tracking_error": 1.76,
    "company": "汇添富基金",
    "scores": {
-    "fee": 29.4,
+    "fee": 26.0,
     "tracking_error": 51.0,
     "scale": 62.2,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 35.7
+   "score": 34.8
   },
   {
    "code": "012870",
@@ -1215,13 +1173,13 @@ window.FUND_DATA = {
    "tracking_error": 1.57,
    "company": "易方达基金",
    "scores": {
-    "fee": 47.1,
+    "fee": 41.7,
     "tracking_error": 63.1,
     "scale": 31.0,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 35.3
+   "score": 34.0
   },
   {
    "code": "019737",
@@ -1242,45 +1200,13 @@ window.FUND_DATA = {
    "tracking_error": 1.87,
    "company": "宝盈基金",
    "scores": {
-    "fee": 47.1,
+    "fee": 41.7,
     "tracking_error": 43.9,
     "scale": 50.3,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 35.3,
-   "limit_change": {
-    "direction": "suspended",
-    "prev_label": "10 元/日",
-    "curr_label": "暂停申购"
-   }
-  },
-  {
-   "code": "023422",
-   "name": "建信纳斯达克100指数(QDII)D人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "限大额",
-   "status_mark": "限大额(单日累计购买上限10元。)",
-   "daily_limit": 10.0,
-   "limit_type": "limited",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 1.3,
-   "buy_fee": 0.0,
-   "scale": 115346292.42,
-   "scale_date": "2026-09-30",
-   "nav": 3.1353,
-   "nav_date": "2026-12-29",
-   "tracking_error": 2.32,
-   "company": "建信基金",
-   "scores": {
-    "fee": 0.0,
-    "tracking_error": 15.3,
-    "scale": 25.3,
-    "limit": 100.0
-   },
-   "score_estimated": [],
-   "score": 35.1
+   "score": 34.0
   },
   {
    "code": "019173",
@@ -1301,69 +1227,13 @@ window.FUND_DATA = {
    "tracking_error": 2.14,
    "company": "摩根基金(中国)",
    "scores": {
-    "fee": 47.1,
+    "fee": 41.7,
     "tracking_error": 26.8,
     "scale": 61.5,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 33.9
-  },
-  {
-   "code": "031065",
-   "name": "建信纳斯达克100指数(QDII)T人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.88,
-   "buy_fee": null,
-   "scale": null,
-   "scale_date": "--",
-   "nav": 3.2279,
-   "nav_date": "2026-12-29",
-   "tracking_error": 2.32,
-   "company": "建信基金",
-   "scores": {
-    "fee": 49.4,
-    "tracking_error": 15.3,
-    "scale": null,
-    "limit": 0.0
-   },
-   "score_estimated": [
-    "scale"
-   ],
-   "score": 32.7
-  },
-  {
-   "code": "021838",
-   "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币",
-   "index": "NDX100",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.7,
-   "buy_fee": null,
-   "scale": 23779871.33,
-   "scale_date": "2026-09-30",
-   "nav": 2.0223,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.62,
-   "company": "嘉实基金",
-   "scores": {
-    "fee": 70.6,
-    "tracking_error": 59.9,
-    "scale": 0.0,
-    "limit": 0.0
-   },
-   "score_estimated": [],
-   "score": 32.6
+   "score": 32.5
   },
   {
    "code": "019548",
@@ -1384,13 +1254,40 @@ window.FUND_DATA = {
    "tracking_error": 2.05,
    "company": "招商基金",
    "scores": {
-    "fee": 29.4,
+    "fee": 26.0,
     "tracking_error": 32.5,
     "scale": 65.8,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 31.9
+   "score": 31.1
+  },
+  {
+   "code": "021838",
+   "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币",
+   "index": "NDX100",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "unavailable",
+   "annual_fee": 0.7,
+   "buy_fee": null,
+   "scale": 23779871.33,
+   "scale_date": "2026-09-30",
+   "nav": 2.0223,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.62,
+   "company": "嘉实基金",
+   "scores": {
+    "fee": 62.5,
+    "tracking_error": 59.9,
+    "scale": 0.0,
+    "limit": 0.0
+   },
+   "score_estimated": [],
+   "score": 30.6
   },
   {
    "code": "015299",
@@ -1411,13 +1308,13 @@ window.FUND_DATA = {
    "tracking_error": 2.56,
    "company": "华夏基金",
    "scores": {
-    "fee": 58.8,
+    "fee": 52.1,
     "tracking_error": 0.0,
     "scale": 41.9,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 25.2
+   "score": 23.5
   },
   {
    "code": "015300",
@@ -1438,13 +1335,13 @@ window.FUND_DATA = {
    "tracking_error": 2.56,
    "company": "华夏基金",
    "scores": {
-    "fee": 23.5,
+    "fee": 20.8,
     "tracking_error": 0.0,
     "scale": 30.9,
     "limit": 0.0
    },
    "score_estimated": [],
-   "score": 13.6
+   "score": 12.9
   },
   {
    "code": "159501",
@@ -1464,77 +1361,17 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 0.99,
    "company": "嘉实基金",
-   "price": 2.03,
-   "price_chg": -1.02,
-   "premium": 16.7,
+   "price": 2.028,
+   "price_chg": -1.12,
+   "premium": 16.59,
    "scores": {
-    "fee": 100.0,
+    "fee": 60.6,
     "tracking_error": 98.4,
     "scale": 61.4,
     "limit": null
    },
    "score_estimated": [],
-   "score": 86.6
-  },
-  {
-   "code": "159659",
-   "name": "纳斯达克100ETF招商",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "场内交易",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "exchange",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.65,
-   "buy_fee": null,
-   "scale": 10273843992.01,
-   "scale_date": "2026-09-30",
-   "nav": 2.0042,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.1,
-   "company": "招商基金",
-   "price": 2.326,
-   "price_chg": -1.02,
-   "premium": 16.06,
-   "scores": {
-    "fee": 87.5,
-    "tracking_error": 89.7,
-    "scale": 50.8,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 76.0
-  },
-  {
-   "code": "159696",
-   "name": "纳指ETF易方达",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "场内交易",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "exchange",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.6,
-   "buy_fee": null,
-   "scale": 5704500383.07,
-   "scale_date": "2026-09-30",
-   "nav": 1.7251,
-   "nav_date": "2026-12-29",
-   "tracking_error": 0.98,
-   "company": "易方达基金",
-   "price": 2.02,
-   "price_chg": -0.93,
-   "premium": 17.09,
-   "scores": {
-    "fee": 100.0,
-    "tracking_error": 99.2,
-    "scale": 27.2,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 75.5
+   "score": 73.5
   },
   {
    "code": "513100",
@@ -1554,137 +1391,17 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 0.98,
    "company": "国泰基金",
-   "price": 2.187,
-   "price_chg": -0.91,
-   "premium": 18.13,
+   "price": 2.182,
+   "price_chg": -1.13,
+   "premium": 17.86,
    "scores": {
-    "fee": 50.0,
+    "fee": 30.3,
     "tracking_error": 99.2,
     "scale": 77.0,
     "limit": null
    },
    "score_estimated": [],
-   "score": 75.4
-  },
-  {
-   "code": "159660",
-   "name": "纳指ETF汇添富",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "场内交易",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "exchange",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.65,
-   "buy_fee": null,
-   "scale": 5774231766.58,
-   "scale_date": "2026-09-30",
-   "nav": 2.0249,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.02,
-   "company": "汇添富基金",
-   "price": 2.329,
-   "price_chg": -1.15,
-   "premium": 15.02,
-   "scores": {
-    "fee": 87.5,
-    "tracking_error": 96.0,
-    "scale": 27.7,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 70.4
-  },
-  {
-   "code": "513390",
-   "name": "纳指100ETF博时",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.65,
-   "buy_fee": null,
-   "scale": 5048198903.37,
-   "scale_date": "2026-09-30",
-   "nav": 2.0785,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.04,
-   "company": "博时基金",
-   "price": 2.389,
-   "price_chg": -0.99,
-   "premium": 14.94,
-   "scores": {
-    "fee": 87.5,
-    "tracking_error": 94.4,
-    "scale": 22.3,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 68.1
-  },
-  {
-   "code": "159632",
-   "name": "纳斯达克ETF华安",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "场内交易",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "exchange",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.8,
-   "buy_fee": null,
-   "scale": 11807689943.57,
-   "scale_date": "2026-09-30",
-   "nav": 2.1055,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.04,
-   "company": "华安基金",
-   "price": 2.414,
-   "price_chg": -1.15,
-   "premium": 14.65,
-   "scores": {
-    "fee": 50.0,
-    "tracking_error": 94.4,
-    "scale": 56.4,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 66.9
-  },
-  {
-   "code": "513870",
-   "name": "纳指ETF富国",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.6,
-   "buy_fee": null,
-   "scale": 2890047086.53,
-   "scale_date": "2026-09-30",
-   "nav": 1.764,
-   "nav_date": "2026-12-29",
-   "tracking_error": 0.97,
-   "company": "富国基金",
-   "price": 2.041,
-   "price_chg": -0.92,
-   "premium": 15.7,
-   "scores": {
-    "fee": 100.0,
-    "tracking_error": 100.0,
-    "scale": 0.0,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 66.7
+   "score": 68.8
   },
   {
    "code": "159941",
@@ -1704,9 +1421,9 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 1.0,
    "company": "广发基金",
-   "price": 1.623,
-   "price_chg": -1.1,
-   "premium": 17.34,
+   "price": 1.619,
+   "price_chg": -1.34,
+   "premium": 17.05,
    "scores": {
     "fee": 0.0,
     "tracking_error": 97.6,
@@ -1717,8 +1434,8 @@ window.FUND_DATA = {
    "score": 65.9
   },
   {
-   "code": "159513",
-   "name": "纳斯达克100ETF大成",
+   "code": "159659",
+   "name": "纳斯达克100ETF招商",
    "index": "NDX100",
    "is_etf": true,
    "status": "场内交易",
@@ -1726,25 +1443,205 @@ window.FUND_DATA = {
    "daily_limit": null,
    "limit_type": "exchange",
    "limit_crosscheck": "n/a",
-   "annual_fee": 1.0,
+   "annual_fee": 0.65,
    "buy_fee": null,
-   "scale": 8247084312.16,
+   "scale": 10273843992.01,
    "scale_date": "2026-09-30",
-   "nav": 1.5419,
+   "nav": 2.0042,
    "nav_date": "2026-12-29",
-   "tracking_error": 1.02,
-   "company": "大成基金",
-   "price": 1.751,
-   "price_chg": -1.24,
-   "premium": 13.56,
+   "tracking_error": 1.1,
+   "company": "招商基金",
+   "price": 2.324,
+   "price_chg": -1.11,
+   "premium": 15.96,
    "scores": {
-    "fee": 0.0,
-    "tracking_error": 96.0,
-    "scale": 42.0,
+    "fee": 53.0,
+    "tracking_error": 89.7,
+    "scale": 50.8,
     "limit": null
    },
    "score_estimated": [],
-   "score": 46.0
+   "score": 64.5
+  },
+  {
+   "code": "159696",
+   "name": "纳指ETF易方达",
+   "index": "NDX100",
+   "is_etf": true,
+   "status": "场内交易",
+   "status_mark": "",
+   "daily_limit": null,
+   "limit_type": "exchange",
+   "limit_crosscheck": "n/a",
+   "annual_fee": 0.6,
+   "buy_fee": null,
+   "scale": 5704500383.07,
+   "scale_date": "2026-09-30",
+   "nav": 1.7251,
+   "nav_date": "2026-12-29",
+   "tracking_error": 0.98,
+   "company": "易方达基金",
+   "price": 2.018,
+   "price_chg": -1.03,
+   "premium": 16.98,
+   "scores": {
+    "fee": 60.6,
+    "tracking_error": 99.2,
+    "scale": 27.2,
+    "limit": null
+   },
+   "score_estimated": [],
+   "score": 62.3
+  },
+  {
+   "code": "159632",
+   "name": "纳斯达克ETF华安",
+   "index": "NDX100",
+   "is_etf": true,
+   "status": "场内交易",
+   "status_mark": "",
+   "daily_limit": null,
+   "limit_type": "exchange",
+   "limit_crosscheck": "n/a",
+   "annual_fee": 0.8,
+   "buy_fee": null,
+   "scale": 11807689943.57,
+   "scale_date": "2026-09-30",
+   "nav": 2.1055,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.04,
+   "company": "华安基金",
+   "price": 2.409,
+   "price_chg": -1.35,
+   "premium": 14.41,
+   "scores": {
+    "fee": 30.3,
+    "tracking_error": 94.4,
+    "scale": 56.4,
+    "limit": null
+   },
+   "score_estimated": [],
+   "score": 60.4
+  },
+  {
+   "code": "159660",
+   "name": "纳指ETF汇添富",
+   "index": "NDX100",
+   "is_etf": true,
+   "status": "场内交易",
+   "status_mark": "",
+   "daily_limit": null,
+   "limit_type": "exchange",
+   "limit_crosscheck": "n/a",
+   "annual_fee": 0.65,
+   "buy_fee": null,
+   "scale": 5774231766.58,
+   "scale_date": "2026-09-30",
+   "nav": 2.0249,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.02,
+   "company": "汇添富基金",
+   "price": 2.325,
+   "price_chg": -1.32,
+   "premium": 14.82,
+   "scores": {
+    "fee": 53.0,
+    "tracking_error": 96.0,
+    "scale": 27.7,
+    "limit": null
+   },
+   "score_estimated": [],
+   "score": 58.9
+  },
+  {
+   "code": "513390",
+   "name": "纳指100ETF博时",
+   "index": "NDX100",
+   "is_etf": true,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "n/a",
+   "annual_fee": 0.65,
+   "buy_fee": null,
+   "scale": 5048198903.37,
+   "scale_date": "2026-09-30",
+   "nav": 2.0785,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.04,
+   "company": "博时基金",
+   "price": 2.384,
+   "price_chg": -1.2,
+   "premium": 14.7,
+   "scores": {
+    "fee": 53.0,
+    "tracking_error": 94.4,
+    "scale": 22.3,
+    "limit": null
+   },
+   "score_estimated": [],
+   "score": 56.6
+  },
+  {
+   "code": "513300",
+   "name": "纳斯达克ETF华夏",
+   "index": "NDX100",
+   "is_etf": true,
+   "status": "场内交易",
+   "status_mark": "",
+   "daily_limit": null,
+   "limit_type": "exchange",
+   "limit_crosscheck": "n/a",
+   "annual_fee": 0.34,
+   "buy_fee": null,
+   "scale": 13913693808.13,
+   "scale_date": "2026-09-30",
+   "nav": 2.3034,
+   "nav_date": "2026-12-29",
+   "tracking_error": 2.23,
+   "company": "华夏基金",
+   "price": 2.679,
+   "price_chg": -1.14,
+   "premium": 16.31,
+   "scores": {
+    "fee": 100.0,
+    "tracking_error": 0.0,
+    "scale": 63.0,
+    "limit": null
+   },
+   "score_estimated": [],
+   "score": 54.3
+  },
+  {
+   "code": "513870",
+   "name": "纳指ETF富国",
+   "index": "NDX100",
+   "is_etf": true,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "n/a",
+   "annual_fee": 0.6,
+   "buy_fee": null,
+   "scale": 2890047086.53,
+   "scale_date": "2026-09-30",
+   "nav": 1.764,
+   "nav_date": "2026-12-29",
+   "tracking_error": 0.97,
+   "company": "富国基金",
+   "price": 2.036,
+   "price_chg": -1.17,
+   "premium": 15.42,
+   "scores": {
+    "fee": 60.6,
+    "tracking_error": 100.0,
+    "scale": 0.0,
+    "limit": null
+   },
+   "score_estimated": [],
+   "score": 53.5
   },
   {
    "code": "513110",
@@ -1764,9 +1661,9 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 1.02,
    "company": "华泰柏瑞基金",
-   "price": 2.417,
-   "price_chg": -1.19,
-   "premium": 13.59,
+   "price": 2.412,
+   "price_chg": -1.39,
+   "premium": 13.35,
    "scores": {
     "fee": 0.0,
     "tracking_error": 96.0,
@@ -1775,36 +1672,6 @@ window.FUND_DATA = {
    },
    "score_estimated": [],
    "score": 39.9
-  },
-  {
-   "code": "513300",
-   "name": "纳斯达克ETF华夏",
-   "index": "NDX100",
-   "is_etf": true,
-   "status": "场内交易",
-   "status_mark": "",
-   "daily_limit": null,
-   "limit_type": "exchange",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.8,
-   "buy_fee": null,
-   "scale": 13913693808.13,
-   "scale_date": "2026-09-30",
-   "nav": 2.3034,
-   "nav_date": "2026-12-29",
-   "tracking_error": 2.23,
-   "company": "华夏基金",
-   "price": 2.682,
-   "price_chg": -1.03,
-   "premium": 16.44,
-   "scores": {
-    "fee": 50.0,
-    "tracking_error": 0.0,
-    "scale": 63.0,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 37.7
   },
   {
    "code": "050025",
@@ -1834,35 +1701,6 @@ window.FUND_DATA = {
    "score": 79.2
   },
   {
-   "code": "031837",
-   "name": "博时标普500ETF联接T(人民币)",
-   "index": "SPX",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "unavailable",
-   "annual_fee": 0.56,
-   "buy_fee": null,
-   "scale": null,
-   "scale_date": "--",
-   "nav": 5.3491,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.27,
-   "company": "博时基金",
-   "scores": {
-    "fee": 100.0,
-    "tracking_error": 97.1,
-    "scale": null,
-    "limit": 50.0
-   },
-   "score_estimated": [
-    "scale"
-   ],
-   "score": 78.1
-  },
-  {
    "code": "017641",
    "name": "摩根标普500指数(QDII)人民币A",
    "index": "SPX",
@@ -1890,6 +1728,35 @@ window.FUND_DATA = {
    "score": 75.3
   },
   {
+   "code": "031837",
+   "name": "博时标普500ETF联接T(人民币)",
+   "index": "SPX",
+   "is_etf": false,
+   "status": "暂停申购",
+   "status_mark": "",
+   "daily_limit": 0,
+   "limit_type": "suspended",
+   "limit_crosscheck": "unavailable",
+   "annual_fee": 0.56,
+   "buy_fee": null,
+   "scale": null,
+   "scale_date": "--",
+   "nav": 5.3491,
+   "nav_date": "2026-12-29",
+   "tracking_error": 1.27,
+   "company": "博时基金",
+   "scores": {
+    "fee": 100.0,
+    "tracking_error": 97.1,
+    "scale": null,
+    "limit": 50.0
+   },
+   "score_estimated": [
+    "scale"
+   ],
+   "score": 74.5
+  },
+  {
    "code": "018738",
    "name": "博时标普500ETF联接E(人民币)",
    "index": "SPX",
@@ -1915,37 +1782,6 @@ window.FUND_DATA = {
    },
    "score_estimated": [],
    "score": 73.8
-  },
-  {
-   "code": "161125",
-   "name": "易方达标普500指数人民币A",
-   "index": "SPX",
-   "is_etf": false,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "confirmed",
-   "annual_fee": 1.0,
-   "buy_fee": 0.12,
-   "scale": 1525966041.52,
-   "scale_date": "2026-09-30",
-   "nav": 3.0094,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.24,
-   "company": "易方达基金",
-   "lof_name": "标普500LOF",
-   "lof_price": 3.107,
-   "lof_chg": -1.24,
-   "lof_premium": 3.24,
-   "scores": {
-    "fee": 44.3,
-    "tracking_error": 100.0,
-    "scale": 69.7,
-    "limit": 50.0
-   },
-   "score_estimated": [],
-   "score": 66.0
   },
   {
    "code": "017028",
@@ -2154,47 +1990,17 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 1.03,
    "company": "南方基金",
-   "price": 1.896,
-   "price_chg": -1.35,
-   "premium": 6.19,
-   "scores": {
-    "fee": 100.0,
-    "tracking_error": 98.3,
-    "scale": 67.3,
-    "limit": null
-   },
-   "score_estimated": [],
-   "score": 88.5
-  },
-  {
-   "code": "159612",
-   "name": "标普500ETF国泰",
-   "index": "SPX",
-   "is_etf": true,
-   "status": "暂停申购",
-   "status_mark": "",
-   "daily_limit": 0,
-   "limit_type": "suspended",
-   "limit_crosscheck": "n/a",
-   "annual_fee": 0.75,
-   "buy_fee": null,
-   "scale": 977549238.98,
-   "scale_date": "2026-09-30",
-   "nav": 1.8372,
-   "nav_date": "2026-12-29",
-   "tracking_error": 1.01,
-   "company": "国泰基金",
-   "price": 1.991,
-   "price_chg": -1.34,
-   "premium": 8.37,
+   "price": 1.895,
+   "price_chg": -1.4,
+   "premium": 6.13,
    "scores": {
     "fee": 100.0,
     "tracking_error": 100.0,
-    "scale": 0.0,
+    "scale": 41.0,
     "limit": null
    },
    "score_estimated": [],
-   "score": 66.7
+   "score": 80.3
   },
   {
    "code": "513500",
@@ -2214,17 +2020,17 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 1.08,
    "company": "博时基金",
-   "price": 2.549,
-   "price_chg": -1.24,
-   "premium": 8.82,
+   "price": 2.554,
+   "price_chg": -1.05,
+   "premium": 9.04,
    "scores": {
     "fee": 0.0,
-    "tracking_error": 94.2,
+    "tracking_error": 95.8,
     "scale": 100.0,
     "limit": null
    },
    "score_estimated": [],
-   "score": 64.7
+   "score": 65.3
   },
   {
    "code": "159655",
@@ -2244,53 +2050,20 @@ window.FUND_DATA = {
    "nav_date": "2026-12-29",
    "tracking_error": 2.21,
    "company": "华夏基金",
-   "price": 1.925,
-   "price_chg": -1.33,
-   "premium": 7.1,
+   "price": 1.923,
+   "price_chg": -1.44,
+   "premium": 6.99,
    "scores": {
     "fee": 100.0,
     "tracking_error": 0.0,
-    "scale": 44.7,
+    "scale": 0.0,
     "limit": null
    },
    "score_estimated": [],
-   "score": 48.2
+   "score": 33.3
   }
  ],
- "changes": [
-  {
-   "code": "016452",
-   "name": "南方纳斯达克100指数发起(QDII)A",
-   "index": "NDX100",
-   "direction": "tightened",
-   "from": "10 元/日",
-   "to": "2 元/日"
-  },
-  {
-   "code": "016453",
-   "name": "南方纳斯达克100指数发起(QDII)C",
-   "index": "NDX100",
-   "direction": "tightened",
-   "from": "10 元/日",
-   "to": "2 元/日"
-  },
-  {
-   "code": "019736",
-   "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  },
-  {
-   "code": "019737",
-   "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-   "index": "NDX100",
-   "direction": "suspended",
-   "from": "10 元/日",
-   "to": "暂停申购"
-  }
- ],
+ "changes": [],
  "history": [
   {
    "code": "019737",
@@ -2654,25 +2427,25 @@ window.FUND_DATA = {
   }
  ],
  "quality": {
-  "fund_count": 79,
+  "fund_count": 73,
   "build_failed": [],
   "tracking_error_failed": [],
   "etf_quote_missing": [],
   "limit_unresolved": [
    "032025",
-   "021000",
    "030178",
+   "021000",
+   "022525",
    "032048",
    "021778",
-   "031256",
-   "022525"
+   "031256"
   ],
-  "limit_crosscheck_confirmed": 44,
+  "limit_crosscheck_confirmed": 41,
   "limit_crosscheck_conflicts": [
    "017641",
    "019172"
   ],
-  "score_estimated_count": 14,
-  "lof_count": 2
+  "score_estimated_count": 13,
+  "lof_count": 1
  }
 };
